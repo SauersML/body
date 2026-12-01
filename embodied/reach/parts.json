@@ -1,0 +1,363 @@
+{
+ "names": [
+  "head",
+  "chest",
+  "belly",
+  "waist",
+  "hips",
+  "left upper arm",
+  "left forearm",
+  "left hand",
+  "right upper arm",
+  "right forearm",
+  "right hand",
+  "left thigh",
+  "left shin",
+  "left foot",
+  "right thigh",
+  "right shin",
+  "right foot",
+  "forehead",
+  "nose",
+  "mouth",
+  "chin",
+  "back of head",
+  "left ear",
+  "left cheek",
+  "left hip",
+  "left shoulder",
+  "left elbow",
+  "left wrist",
+  "left palm",
+  "back of left hand",
+  "left thumb",
+  "left index finger",
+  "left knee",
+  "left calf",
+  "left ankle",
+  "left toes",
+  "left heel",
+  "right ear",
+  "right cheek",
+  "right hip",
+  "right shoulder",
+  "right elbow",
+  "right wrist",
+  "right palm",
+  "back of right hand",
+  "right thumb",
+  "right index finger",
+  "right knee",
+  "right calf",
+  "right ankle",
+  "right toes",
+  "right heel",
+  "navel"
+ ],
+ "words": {
+  "head": "head",
+  "chest": "chest",
+  "belly": "belly",
+  "waist": "lower back",
+  "hips": "hips",
+  "left upper arm": "left upper arm",
+  "left forearm": "left forearm",
+  "left hand": "left hand",
+  "right upper arm": "right upper arm",
+  "right forearm": "right forearm",
+  "right hand": "right hand",
+  "left thigh": "left thigh",
+  "left shin": "left shin",
+  "left foot": "left foot",
+  "right thigh": "right thigh",
+  "right shin": "right shin",
+  "right foot": "right foot",
+  "forehead": "forehead",
+  "nose": "nose",
+  "mouth": "mouth",
+  "chin": "chin",
+  "back of head": "back of head",
+  "left ear": "left ear",
+  "left cheek": "left cheek",
+  "left hip": "left hip",
+  "left shoulder": "left shoulder",
+  "left elbow": "left elbow",
+  "left wrist": "left wrist",
+  "left palm": "left palm",
+  "back of left hand": "back of left hand",
+  "left thumb": "left thumb",
+  "left index finger": "left index finger",
+  "left knee": "left knee",
+  "left calf": "left calf",
+  "left ankle": "left ankle",
+  "left toes": "left toes",
+  "left heel": "left heel",
+  "right ear": "right ear",
+  "right cheek": "right cheek",
+  "right hip": "right hip",
+  "right shoulder": "right shoulder",
+  "right elbow": "right elbow",
+  "right wrist": "right wrist",
+  "right palm": "right palm",
+  "back of right hand": "back of right hand",
+  "right thumb": "right thumb",
+  "right index finger": "right index finger",
+  "right knee": "right knee",
+  "right calf": "right calf",
+  "right ankle": "right ankle",
+  "right toes": "right toes",
+  "right heel": "right heel",
+  "navel": "navel"
+ },
+ "held": [
+  "back of head",
+  "left ear",
+  "right cheek",
+  "navel",
+  "right hip",
+  "left elbow",
+  "right wrist",
+  "left thumb",
+  "right shoulder",
+  "right knee",
+  "left ankle",
+  "left heel"
+ ],
+ "train": [
+  "head",
+  "chest",
+  "belly",
+  "waist",
+  "hips",
+  "left upper arm",
+  "left forearm",
+  "left hand",
+  "right upper arm",
+  "right forearm",
+  "right hand",
+  "left thigh",
+  "left shin",
+  "left foot",
+  "right thigh",
+  "right shin",
+  "right foot",
+  "forehead",
+  "nose",
+  "mouth",
+  "chin",
+  "left cheek",
+  "left hip",
+  "left shoulder",
+  "left wrist",
+  "left palm",
+  "back of left hand",
+  "left index finger",
+  "left knee",
+  "left calf",
+  "left toes",
+  "right ear",
+  "right elbow",
+  "right palm",
+  "back of right hand",
+  "right thumb",
+  "right index finger",
+  "right calf",
+  "right ankle",
+  "right toes",
+  "right heel"
+ ],
+ "allowed": {
+  "head": [
+   "left",
+   "right"
+  ],
+  "chest": [
+   "left",
+   "right"
+  ],
+  "belly": [
+   "left",
+   "right"
+  ],
+  "waist": [
+   "left",
+   "right"
+  ],
+  "hips": [
+   "left",
+   "right"
+  ],
+  "left upper arm": [
+   "right"
+  ],
+  "left forearm": [
+   "right"
+  ],
+  "left hand": [
+   "right"
+  ],
+  "right upper arm": [
+   "left"
+  ],
+  "right forearm": [
+   "left"
+  ],
+  "right hand": [
+   "left"
+  ],
+  "left thigh": [
+   "left",
+   "right"
+  ],
+  "left shin": [
+   "left",
+   "right"
+  ],
+  "left foot": [
+   "left",
+   "right"
+  ],
+  "right thigh": [
+   "left",
+   "right"
+  ],
+  "right shin": [
+   "left",
+   "right"
+  ],
+  "right foot": [
+   "left",
+   "right"
+  ],
+  "forehead": [
+   "left",
+   "right"
+  ],
+  "nose": [
+   "left",
+   "right"
+  ],
+  "mouth": [
+   "left",
+   "right"
+  ],
+  "chin": [
+   "left",
+   "right"
+  ],
+  "back of head": [
+   "left",
+   "right"
+  ],
+  "left ear": [
+   "left",
+   "right"
+  ],
+  "left cheek": [
+   "left",
+   "right"
+  ],
+  "left hip": [
+   "left",
+   "right"
+  ],
+  "left shoulder": [
+   "right"
+  ],
+  "left elbow": [
+   "right"
+  ],
+  "left wrist": [
+   "right"
+  ],
+  "left palm": [
+   "right"
+  ],
+  "back of left hand": [
+   "right"
+  ],
+  "left thumb": [
+   "right"
+  ],
+  "left index finger": [
+   "right"
+  ],
+  "left knee": [
+   "left",
+   "right"
+  ],
+  "left calf": [
+   "left",
+   "right"
+  ],
+  "left ankle": [
+   "left",
+   "right"
+  ],
+  "left toes": [
+   "left",
+   "right"
+  ],
+  "left heel": [
+   "left",
+   "right"
+  ],
+  "right ear": [
+   "left",
+   "right"
+  ],
+  "right cheek": [
+   "left",
+   "right"
+  ],
+  "right hip": [
+   "left",
+   "right"
+  ],
+  "right shoulder": [
+   "left"
+  ],
+  "right elbow": [
+   "left"
+  ],
+  "right wrist": [
+   "left"
+  ],
+  "right palm": [
+   "left"
+  ],
+  "back of right hand": [
+   "left"
+  ],
+  "right thumb": [
+   "left"
+  ],
+  "right index finger": [
+   "left"
+  ],
+  "right knee": [
+   "left",
+   "right"
+  ],
+  "right calf": [
+   "left",
+   "right"
+  ],
+  "right ankle": [
+   "left",
+   "right"
+  ],
+  "right toes": [
+   "left",
+   "right"
+  ],
+  "right heel": [
+   "left",
+   "right"
+  ],
+  "navel": [
+   "left",
+   "right"
+  ]
+ }
+}

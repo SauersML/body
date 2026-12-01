@@ -1,0 +1,112 @@
+{
+ "q17b": {
+  "rsa_all": 0.5287242368716,
+  "rsa_new": 0.6514459197331799,
+  "rsa_old": 0.43275130003339535,
+  "nearest": {
+   "back of head": [
+    "forehead",
+    "right ear"
+   ],
+   "left ear": [
+    "right ear",
+    "left cheek"
+   ],
+   "right cheek": [
+    "right ear",
+    "mouth"
+   ],
+   "navel": [
+    "belly",
+    "waist"
+   ],
+   "right hip": [
+    "left hip",
+    "hips"
+   ],
+   "left elbow": [
+    "right elbow",
+    "left forearm"
+   ],
+   "right wrist": [
+    "left wrist",
+    "back of right hand"
+   ],
+   "left thumb": [
+    "left index finger",
+    "left palm"
+   ],
+   "right shoulder": [
+    "left shoulder",
+    "chest"
+   ],
+   "right knee": [
+    "right calf",
+    "right calf"
+   ],
+   "left ankle": [
+    "left calf",
+    "left foot"
+   ],
+   "left heel": [
+    "left foot",
+    "left foot"
+   ]
+  }
+ },
+ "q8b": {
+  "rsa_all": 0.5658733862643929,
+  "rsa_new": 0.6845319251973243,
+  "rsa_old": 0.5316110872572872,
+  "nearest": {
+   "back of head": [
+    "head",
+    "right ear"
+   ],
+   "left ear": [
+    "right ear",
+    "left cheek"
+   ],
+   "right cheek": [
+    "left cheek",
+    "mouth"
+   ],
+   "navel": [
+    "belly",
+    "waist"
+   ],
+   "right hip": [
+    "left hip",
+    "hips"
+   ],
+   "left elbow": [
+    "right elbow",
+    "left forearm"
+   ],
+   "right wrist": [
+    "left wrist",
+    "back of right hand"
+   ],
+   "left thumb": [
+    "left index finger",
+    "left palm"
+   ],
+   "right shoulder": [
+    "left shoulder",
+    "chest"
+   ],
+   "right knee": [
+    "left knee",
+    "right calf"
+   ],
+   "left ankle": [
+    "right ankle",
+    "left foot"
+   ],
+   "left heel": [
+    "right heel",
+    "left foot"
+   ]
+  }
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "held_parts": [
+  "back of head",
+  "left ear",
+  "left elbow",
+  "left knee",
+  "left thumb",
+  "navel",
+  "right ear",
+  "right elbow",
+  "right knee",
+  "right thumb"
+ ],
+ "a_layout": {
+  "all_pairs": {
+   "body": 0.5774,
+   "room": 0.4502,
+   "rand": 0.1084,
+   "body_ci": [
+    0.4409,
+    0.702
+   ],
+   "room_ci": [
+    0.3051,
+    0.5962
+   ],
+   "rand_ci": [
+    -0.0065,
+    0.23
+   ],
+   "body_minus_room": 0.1272,
+   "body_minus_room_ci": [
+    0.0178,
+    0.2448
+   ],
+   "body_minus_room_boot_p_le0": 0.0125,
+   "body_minus_rand": 0.469,
+   "body_minus_rand_ci": [
+    0.2987,
+    0.6125
+   ],
+   "body_minus_rand_boot_p_le0": 0.0,
+   "n_pairs": 1378
+  },
+  "pairs_with_held_part": {
+   "body": 0.4707,
+   "room": 0.4141,
+   "rand": 0.0758,
+   "body_ci": [
+    0.3282,
+    0.6518
+   ],
+   "room_ci": [
+    0.2055,
+    0.6409
+   ],
+   "rand_ci": [
+    -0.1993,
+    0.3379
+   ],
+   "body_minus_room": 0.0566,
+   "body_minus_room_ci": [
+    -0.0978,
+    0.2297
+   ],
+   "body_minus_room_boot_p_le0": 0.2335,
+   "body_minus_rand": 0.3949,
+   "body_minus_rand_ci": [
+    0.1172,
+    0.7465
+   ],
+   "body_minus_rand_boot_p_le0": 0.002,
+   "n_pairs": 475
+  }
+ },
+ "b_reach": {
+  "seed0": {
+   "arms": "q8b - q8b_room",
+   "n": 320,
+   "same_episodes": true,
+   "body_cm": 17.26,
+   "room_cm": 18.21,
+   "diff_cm": -0.95,
+   "diff_cm_ci": [
+    -4.248,
+    1.605
+   ],
+   "within5_diff": 0.0219,
+   "within10_diff": -0.0094,
+   "within10_diff_ci": [
+    -0.134,
+    0.103
+   ],
+   "parts_body_closer": 4,
+   "per_part": {
+    "back of head": {
+     "diff_cm": 1.2,
+     "ci": [
+      0.37,
+      2.0
+     ]
+    },
+    "left ear": {
+     "diff_cm": -0.16,
+     "ci": [
+      -1.4,
+      1.07
+     ]
+    },
+    "left elbow": {
+     "diff_cm": 2.79,
+     "ci": [
+      0.05,
+      5.43
+     ]
+    },
+    "left thumb": {
+     "diff_cm": 2.41,
+     "ci": [
+      0.02,
+      4.65
+     ]
+    },
+    "left knee": {
+     "diff_cm": -4.8,
+     "ci": [
+      -9.32,
+      -0.05
+     ]
+    },
+    "right ear": {
+     "diff_cm": 0.2,
+     "ci": [
+      -1.22,
+      1.68
+     ]
+    },
+    "right elbow": {
+     "diff_cm": 1.89,
+     "ci": [
+      -0.74,
+      4.45
+     ]
+    },
+    "right thumb": {
+     "diff_cm": 2.44,
+     "ci": [
+      0.42,
+      4.45
+     ]
+    },
+    "right knee": {
+     "diff_cm": -12.51,
+     "ci": [
+      -15.77,
+      -9.02
+     ]
+    },
+    "navel": {
+     "diff_cm": -2.96,
+     "ci": [
+      -5.13,
+      -0.67
+     ]
+    }
+   }
+  },
+  "seed1": {
+   "pending": [
+    "q8b_room_s1"
+   ]
+  },
+  "seed2": {
+   "pending": [
+    "q8b_s2",
+    "q8b_room_s2"
+   ]
+  },
+  "seed3": {
+   "pending": [
+    "q8b_s3",
+    "q8b_room_s3"
+   ]
+  },
+  "pooled": {
+   "seeds": 1,
+   "n": 320,
+   "diff_cm": -0.95,
+   "diff_cm_ci": [
+    -4.098,
+    1.519
+   ],
+   "within10_diff": -0.0094,
+   "within10_diff_ci": [
+    -0.138,
+    0.103
+   ],
+   "per_part": {
+    "back of head": 1.2,
+    "left ear": -0.16,
+    "left elbow": 2.79,
+    "left thumb": 2.41,
+    "left knee": -4.8,
+    "right ear": 0.2,
+    "right elbow": 1.89,
+    "right thumb": 2.44,
+    "right knee": -12.51,
+    "navel": -2.96
+   }
+  }
+ }
+}

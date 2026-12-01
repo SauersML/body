@@ -1,0 +1,270 @@
+{
+ "design": [
+  "Same map and test as bm_holm.py (the published asked-version, mean r .298, p .003), with the emotion state replaced:",
+  "  map at layer L: the mapfit rule refit at L (17 places x 24 fit wordings; U = top-16 PCs; s = code RMS); 43 place codes;",
+  "  Gaussian field (sd 20 px) over the 38 located parts' emBODY positions, centred; region = mean over its pixels.",
+  "  emotion state (here): mean over the emotion's 20 stories of the story state, minus the same for the 20 neutral stories,",
+  "  projected into the map: D_e = U^T (hbar_e - hbar_neutral) / s.  Map_e = field . D_e.",
+  "  statistic: per emotion, Pearson r over the 11 regions after removing each region's mean over the 13 emotions, in both",
+  "  Qwen's and the humans' maps; mean over the 13 emotions.",
+  "  nulls: (a) shuffled layouts: the 38 located parts' positions permuted among the parts (10,000 for the primary cell,",
+  "  2,000 otherwise); (c) emotion labels permuted among the 13 emotions (10,000); (b) random directions: each emotion's difference replaced by a Gaussian vector of the same norm in the",
+  "  full 4096-d space (2,000 draws); one-sided p = (1 + #null >= real) / (n + 1).",
+  "PRIMARY (fixed before results): layer 30, mean-pooled stories. Also layers 28 and 32, and final-token pooling.",
+  "Decode check: 5-fold stratified CV over stories, logistic regression on layer-30 mean-pooled states (14 classes), and",
+  "nearest-direction (cosine to the training folds' class means minus the neutral mean; 13 emotion classes).",
+  "Injection check (inject.npz): D_e = mean over touch sentences of the layer-30 code change when the emotion direction is"
+ ],
+ "layers": [
+  20,
+  28,
+  30,
+  32
+ ],
+ "map_check": {
+  "L_map": 30,
+  "corr": 0.9999932466796037,
+  "max_abs": 0.017451090601651842
+ },
+ "cells": {
+  "L28_mean": {
+   "mean_r": 0.0276,
+   "p_shuffled_layout": 0.3423288355822089,
+   "p_label_perm": 0.4022597740225977,
+   "null_layout_mean": -0.0001,
+   "p_random_dirs": 0.4062968515742129,
+   "null_rand_mean": -0.0016,
+   "per_emotion": {
+    "anger": -0.404,
+    "fear": 0.485,
+    "disgust": 0.207,
+    "happiness": -0.247,
+    "sadness": -0.719,
+    "surprise": 0.183,
+    "anxiety": 0.109,
+    "love": 0.359,
+    "depression": -0.605,
+    "contempt": 0.244,
+    "pride": 0.443,
+    "shame": -0.069,
+    "envy": 0.374
+   },
+   "in_map_fraction": 0.066
+  },
+  "L30_mean": {
+   "mean_r": -0.0392,
+   "p_shuffled_layout": 0.7117288271172882,
+   "p_label_perm": 0.6042395760423958,
+   "null_layout_mean": 0.0001,
+   "p_random_dirs": 0.632183908045977,
+   "null_rand_mean": 0.0002,
+   "per_emotion": {
+    "anger": -0.296,
+    "fear": 0.336,
+    "disgust": 0.216,
+    "happiness": -0.349,
+    "sadness": -0.763,
+    "surprise": -0.185,
+    "anxiety": 0.133,
+    "love": 0.416,
+    "depression": -0.67,
+    "contempt": 0.001,
+    "pride": 0.502,
+    "shame": -0.137,
+    "envy": 0.287
+   },
+   "in_map_fraction": 0.0443
+  },
+  "L32_mean": {
+   "mean_r": -0.0181,
+   "p_shuffled_layout": 0.5942028985507246,
+   "p_label_perm": 0.5396460353964604,
+   "null_layout_mean": -0.0004,
+   "p_random_dirs": 0.5592203898050975,
+   "null_rand_mean": 0.0013,
+   "per_emotion": {
+    "anger": -0.28,
+    "fear": 0.46,
+    "disgust": 0.188,
+    "happiness": -0.208,
+    "sadness": -0.736,
+    "surprise": -0.204,
+    "anxiety": 0.22,
+    "love": 0.485,
+    "depression": -0.716,
+    "contempt": 0.392,
+    "pride": 0.181,
+    "shame": -0.441,
+    "envy": 0.424
+   },
+   "in_map_fraction": 0.0286
+  },
+  "L28_last": {
+   "mean_r": 0.1223,
+   "p_shuffled_layout": 0.1344327836081959,
+   "p_label_perm": 0.12868713128687131,
+   "null_layout_mean": 0.0023,
+   "p_random_dirs": 0.14342828585707146,
+   "null_rand_mean": -0.0077,
+   "per_emotion": {
+    "anger": 0.502,
+    "fear": 0.569,
+    "disgust": 0.238,
+    "happiness": 0.34,
+    "sadness": -0.175,
+    "surprise": 0.355,
+    "anxiety": 0.516,
+    "love": 0.422,
+    "depression": -0.448,
+    "contempt": 0.268,
+    "pride": 0.11,
+    "shame": -0.319,
+    "envy": -0.789
+   },
+   "in_map_fraction": 0.0074
+  },
+  "L30_last": {
+   "mean_r": -0.0785,
+   "p_shuffled_layout": 0.7806096951524237,
+   "p_label_perm": 0.7693230676932307,
+   "null_layout_mean": 0.0017,
+   "p_random_dirs": 0.7376311844077961,
+   "null_rand_mean": -0.0037,
+   "per_emotion": {
+    "anger": -0.188,
+    "fear": 0.131,
+    "disgust": 0.16,
+    "happiness": -0.011,
+    "sadness": -0.517,
+    "surprise": 0.137,
+    "anxiety": 0.342,
+    "love": 0.048,
+    "depression": -0.624,
+    "contempt": 0.088,
+    "pride": 0.096,
+    "shame": 0.082,
+    "envy": -0.763
+   },
+   "in_map_fraction": 0.0086
+  },
+  "L32_last": {
+   "mean_r": 0.0751,
+   "p_shuffled_layout": 0.21189405297351324,
+   "p_label_perm": 0.21637836216378362,
+   "null_layout_mean": 0.0025,
+   "p_random_dirs": 0.26286856571714146,
+   "null_rand_mean": 0.0007,
+   "per_emotion": {
+    "anger": -0.339,
+    "fear": 0.449,
+    "disgust": 0.166,
+    "happiness": 0.156,
+    "sadness": -0.357,
+    "surprise": 0.355,
+    "anxiety": 0.066,
+    "love": 0.537,
+    "depression": -0.641,
+    "contempt": 0.27,
+    "pride": 0.468,
+    "shame": 0.171,
+    "envy": -0.324
+   },
+   "in_map_fraction": 0.0071
+  }
+ },
+ "primary": {
+  "mean_r": -0.0392,
+  "p_shuffled_layout": 0.7117288271172882,
+  "p_label_perm": 0.6042395760423958,
+  "null_layout_mean": 0.0001,
+  "p_random_dirs": 0.632183908045977,
+  "null_rand_mean": 0.0002,
+  "per_emotion": {
+   "anger": -0.296,
+   "fear": 0.336,
+   "disgust": 0.216,
+   "happiness": -0.349,
+   "sadness": -0.763,
+   "surprise": -0.185,
+   "anxiety": 0.133,
+   "love": 0.416,
+   "depression": -0.67,
+   "contempt": 0.001,
+   "pride": 0.502,
+   "shame": -0.137,
+   "envy": 0.287
+  },
+  "in_map_fraction": 0.0443
+ },
+ "decode": {
+  "logreg_14class_cv_acc": 0.789,
+  "chance_14": 0.071,
+  "nearest_direction_13class_cv_acc": 0.473,
+  "chance_13": 0.077
+ },
+ "inject": {
+  "x1": {
+   "mean_r": 0.1147,
+   "p_shuffled_layout": 0.03698150924537731,
+   "p_label_perm": 0.15278472152784722,
+   "mean_abs_code_change": 0.1143,
+   "per_emotion": {
+    "anger": -0.178,
+    "fear": 0.333,
+    "disgust": 0.218,
+    "happiness": -0.294,
+    "sadness": -0.639,
+    "surprise": 0.613,
+    "anxiety": 0.287,
+    "love": 0.526,
+    "depression": -0.636,
+    "contempt": 0.662,
+    "pride": 0.513,
+    "shame": -0.031,
+    "envy": 0.117
+   }
+  },
+  "x4": {
+   "mean_r": -0.0118,
+   "p_shuffled_layout": 0.5747126436781609,
+   "p_label_perm": 0.5315468453154685,
+   "mean_abs_code_change": 0.2889,
+   "per_emotion": {
+    "anger": -0.18,
+    "fear": 0.312,
+    "disgust": 0.198,
+    "happiness": -0.271,
+    "sadness": -0.63,
+    "surprise": 0.146,
+    "anxiety": 0.499,
+    "love": 0.342,
+    "depression": -0.584,
+    "contempt": -0.438,
+    "pride": 0.518,
+    "shame": -0.381,
+    "envy": 0.316
+   }
+  },
+  "rand": {
+   "mean_r": -0.0109,
+   "p_shuffled_layout": 0.5977011494252874,
+   "p_label_perm": 0.5500449955004499,
+   "mean_abs_code_change": 0.1137,
+   "per_emotion": {
+    "anger": 0.133,
+    "fear": -0.574,
+    "disgust": -0.096,
+    "happiness": 0.288,
+    "sadness": 0.412,
+    "surprise": -0.038,
+    "anxiety": -0.427,
+    "love": -0.041,
+    "depression": 0.688,
+    "contempt": 0.297,
+    "pride": -0.711,
+    "shame": 0.08,
+    "envy": -0.155
+   }
+  }
+ }
+}

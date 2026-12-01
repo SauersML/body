@@ -1,0 +1,93 @@
+{
+ "L": 30,
+ "body_check": {
+  "max_abs": 0.14865422248840332,
+  "corr": 0.9998736497241466
+ },
+ "maps": {
+  "city": {
+   "items": [
+    "Reykjavik",
+    "London",
+    "Lagos",
+    "Cairo",
+    "Moscow",
+    "Mumbai",
+    "Beijing",
+    "Tokyo",
+    "Sydney",
+    "Auckland",
+    "Honolulu",
+    "Anchorage",
+    "Vancouver",
+    "Mexico City",
+    "New York",
+    "Lima",
+    "Buenos Aires"
+   ],
+   "prefix": "I close my eyes and picture a map of the world.\n",
+   "suffix": "\nThe city I was thinking of is",
+   "s": 4.7839579582214355,
+   "overlap_with_body": 0.013543074950575829,
+   "own_item_test_acc": 0.9852941176470589,
+   "body_part_acc": 0.6367924528301887,
+   "inmap_parts": 0.011866175569593906
+  },
+  "key": {
+   "items": [
+    "Escape key",
+    "Tab key",
+    "Q key",
+    "T key",
+    "P key",
+    "Backspace key",
+    "A key",
+    "G key",
+    "L key",
+    "Enter key",
+    "left Shift key",
+    "Z key",
+    "B key",
+    "M key",
+    "right Shift key",
+    "space bar",
+    "F5 key"
+   ],
+   "prefix": "I close my eyes and picture my computer keyboard.\n",
+   "suffix": "\nThe key I was thinking of is the",
+   "s": 6.0017290115356445,
+   "overlap_with_body": 0.029514841735363007,
+   "own_item_test_acc": 1.0,
+   "body_part_acc": 0.5566037735849056,
+   "inmap_parts": 0.01804976351559162
+  },
+  "chess": {
+   "items": [
+    "a1",
+    "h1",
+    "a8",
+    "h8",
+    "d4",
+    "e5",
+    "c3",
+    "f6",
+    "b7",
+    "g2",
+    "d8",
+    "e1",
+    "a4",
+    "h5",
+    "c6",
+    "f3",
+    "e4"
+   ],
+   "prefix": "I close my eyes and picture a chessboard.\n",
+   "suffix": "\nThe square I was thinking of is",
+   "s": 5.305516242980957,
+   "overlap_with_body": 0.013533355668187141,
+   "own_item_test_acc": 0.9338235294117647,
+   "body_part_acc": 0.5283018867924528,
+   "inmap_parts": 0.012498274445533752
+  }
+ }
+}

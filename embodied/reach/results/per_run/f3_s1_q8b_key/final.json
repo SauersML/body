@@ -1,0 +1,292 @@
+{
+ "arm": "q8b_key",
+ "iters": 1250,
+ "train_minutes": 117.99984670082728,
+ "skipped": 0,
+ "masked_total": 0,
+ "eval": {
+  "held": {
+   "success": 0.03125,
+   "success10": 0.18607954545454544,
+   "mean_cm": 18.998727798461914,
+   "median_cm": 16.58428192138672,
+   "nearest_is_target": 0.02556818181818182,
+   "per_part": {
+    "head": {
+     "success": 0.046875,
+     "success10": 0.390625,
+     "mean_cm": 11.724525451660156
+    },
+    "waist": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 19.487056732177734
+    },
+    "left foot": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 30.514484405517578
+    },
+    "right foot": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 32.64825439453125
+    },
+    "mouth": {
+     "success": 0.234375,
+     "success10": 0.625,
+     "mean_cm": 8.864967346191406
+    },
+    "left shoulder": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 29.196712493896484
+    },
+    "back of left hand": {
+     "success": 0.0,
+     "success10": 0.203125,
+     "mean_cm": 17.04350471496582
+    },
+    "left calf": {
+     "success": 0.015625,
+     "success10": 0.25,
+     "mean_cm": 12.44084644317627
+    },
+    "right shoulder": {
+     "success": 0.0,
+     "success10": 0.03125,
+     "mean_cm": 19.012365341186523
+    },
+    "back of right hand": {
+     "success": 0.046875,
+     "success10": 0.453125,
+     "mean_cm": 11.994418144226074
+    },
+    "right calf": {
+     "success": 0.0,
+     "success10": 0.09375,
+     "mean_cm": 16.058849334716797
+    }
+   }
+  },
+  "seen": {
+   "success": 0.06696428571428571,
+   "success10": 0.3005952380952381,
+   "mean_cm": 16.2047176361084,
+   "median_cm": 14.28251838684082,
+   "nearest_is_target": 0.05357142857142857,
+   "per_part": {
+    "chest": {
+     "success": 0.0,
+     "success10": 0.4375,
+     "mean_cm": 11.459722518920898
+    },
+    "belly": {
+     "success": 0.0,
+     "success10": 0.5625,
+     "mean_cm": 9.550854682922363
+    },
+    "hips": {
+     "success": 0.0,
+     "success10": 0.1875,
+     "mean_cm": 17.333730697631836
+    },
+    "left upper arm": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 16.02606201171875
+    },
+    "left forearm": {
+     "success": 0.0,
+     "success10": 0.6875,
+     "mean_cm": 9.837392807006836
+    },
+    "left hand": {
+     "success": 0.125,
+     "success10": 0.3125,
+     "mean_cm": 11.225493431091309
+    },
+    "right upper arm": {
+     "success": 0.0,
+     "success10": 0.5,
+     "mean_cm": 12.674323081970215
+    },
+    "right forearm": {
+     "success": 0.0,
+     "success10": 0.3125,
+     "mean_cm": 13.97731876373291
+    },
+    "right hand": {
+     "success": 0.125,
+     "success10": 0.4375,
+     "mean_cm": 11.067075729370117
+    },
+    "left thigh": {
+     "success": 0.0625,
+     "success10": 0.3125,
+     "mean_cm": 13.147102355957031
+    },
+    "left shin": {
+     "success": 0.0,
+     "success10": 0.0625,
+     "mean_cm": 20.378141403198242
+    },
+    "right thigh": {
+     "success": 0.0625,
+     "success10": 0.3125,
+     "mean_cm": 12.723973274230957
+    },
+    "right shin": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 23.312379837036133
+    },
+    "forehead": {
+     "success": 0.0,
+     "success10": 0.0625,
+     "mean_cm": 17.156553268432617
+    },
+    "nose": {
+     "success": 0.125,
+     "success10": 0.5625,
+     "mean_cm": 10.578045845031738
+    },
+    "chin": {
+     "success": 0.1875,
+     "success10": 0.625,
+     "mean_cm": 8.249974250793457
+    },
+    "back of head": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 18.158910751342773
+    },
+    "left ear": {
+     "success": 0.0,
+     "success10": 0.25,
+     "mean_cm": 13.545698165893555
+    },
+    "left cheek": {
+     "success": 0.25,
+     "success10": 0.6875,
+     "mean_cm": 7.934791564941406
+    },
+    "left hip": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 25.63014030456543
+    },
+    "left elbow": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 22.99176597595215
+    },
+    "left wrist": {
+     "success": 0.0625,
+     "success10": 0.5625,
+     "mean_cm": 11.454134941101074
+    },
+    "left palm": {
+     "success": 0.125,
+     "success10": 0.3125,
+     "mean_cm": 12.92239761352539
+    },
+    "left thumb": {
+     "success": 0.0625,
+     "success10": 0.5,
+     "mean_cm": 10.487530708312988
+    },
+    "left index finger": {
+     "success": 0.0625,
+     "success10": 0.4375,
+     "mean_cm": 13.084992408752441
+    },
+    "left knee": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 18.079036712646484
+    },
+    "left ankle": {
+     "success": 0.125,
+     "success10": 0.1875,
+     "mean_cm": 21.74911117553711
+    },
+    "left toes": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 33.13999938964844
+    },
+    "left heel": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 31.247901916503906
+    },
+    "right ear": {
+     "success": 0.0,
+     "success10": 0.3125,
+     "mean_cm": 13.475030899047852
+    },
+    "right cheek": {
+     "success": 0.3125,
+     "success10": 0.75,
+     "mean_cm": 8.629638671875
+    },
+    "right hip": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 17.51534080505371
+    },
+    "right elbow": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 24.70659828186035
+    },
+    "right wrist": {
+     "success": 0.5625,
+     "success10": 0.75,
+     "mean_cm": 7.922314167022705
+    },
+    "right palm": {
+     "success": 0.0625,
+     "success10": 0.5,
+     "mean_cm": 10.466329574584961
+    },
+    "right thumb": {
+     "success": 0.0,
+     "success10": 0.5625,
+     "mean_cm": 10.9733247756958
+    },
+    "right index finger": {
+     "success": 0.125,
+     "success10": 0.5625,
+     "mean_cm": 10.609622955322266
+    },
+    "right knee": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 24.92711639404297
+    },
+    "right ankle": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 25.85952377319336
+    },
+    "right toes": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 33.46887969970703
+    },
+    "right heel": {
+     "success": 0.0,
+     "success10": 0.0,
+     "mean_cm": 26.350086212158203
+    },
+    "navel": {
+     "success": 0.375,
+     "success10": 0.875,
+     "mean_cm": 6.569798469543457
+    }
+   }
+  }
+ }
+}

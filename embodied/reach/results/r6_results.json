@@ -1,0 +1,4111 @@
+{
+ "arms": {
+  "q8b": {
+   "iters": 1250,
+   "train_minutes": 215.7,
+   "held": {
+    "n": 320,
+    "nparts": 10,
+    "mean_cm": 17.26,
+    "mean_cm_ci": [
+     14.6197,
+     20.1294
+    ],
+    "within5": 0.025,
+    "within5_ci": [
+     0.0031,
+     0.0594
+    ],
+    "within10": 0.1125,
+    "within10_ci": [
+     0.0437,
+     0.1906
+    ],
+    "per_part": {
+     "back of head": {
+      "n": 32,
+      "mean_cm": 19.24,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ear": {
+      "n": 32,
+      "mean_cm": 14.36,
+      "within5": 0.0,
+      "within10": 0.031
+     },
+     "left elbow": {
+      "n": 32,
+      "mean_cm": 23.46,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left thumb": {
+      "n": 32,
+      "mean_cm": 12.45,
+      "within5": 0.031,
+      "within10": 0.25
+     },
+     "left knee": {
+      "n": 32,
+      "mean_cm": 18.54,
+      "within5": 0.0,
+      "within10": 0.094
+     },
+     "right ear": {
+      "n": 32,
+      "mean_cm": 13.65,
+      "within5": 0.031,
+      "within10": 0.125
+     },
+     "right elbow": {
+      "n": 32,
+      "mean_cm": 25.0,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right thumb": {
+      "n": 32,
+      "mean_cm": 13.03,
+      "within5": 0.062,
+      "within10": 0.188
+     },
+     "right knee": {
+      "n": 32,
+      "mean_cm": 19.37,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "navel": {
+      "n": 32,
+      "mean_cm": 13.5,
+      "within5": 0.125,
+      "within10": 0.312
+     }
+    }
+   },
+   "seen": {
+    "n": 344,
+    "nparts": 43,
+    "mean_cm": 14.16,
+    "mean_cm_ci": [
+     12.1825,
+     16.3147
+    ],
+    "within5": 0.1017,
+    "within5_ci": [
+     0.0494,
+     0.1686
+    ],
+    "within10": 0.3663,
+    "within10_ci": [
+     0.2703,
+     0.4652
+    ],
+    "per_part": {
+     "head": {
+      "n": 8,
+      "mean_cm": 5.65,
+      "within5": 0.625,
+      "within10": 1.0
+     },
+     "chest": {
+      "n": 8,
+      "mean_cm": 9.21,
+      "within5": 0.375,
+      "within10": 0.625
+     },
+     "belly": {
+      "n": 8,
+      "mean_cm": 10.73,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "waist": {
+      "n": 8,
+      "mean_cm": 15.77,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "hips": {
+      "n": 8,
+      "mean_cm": 11.31,
+      "within5": 0.125,
+      "within10": 0.25
+     },
+     "left upper arm": {
+      "n": 8,
+      "mean_cm": 11.2,
+      "within5": 0.0,
+      "within10": 0.5
+     },
+     "left forearm": {
+      "n": 8,
+      "mean_cm": 10.22,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "left hand": {
+      "n": 8,
+      "mean_cm": 9.23,
+      "within5": 0.25,
+      "within10": 0.5
+     },
+     "right upper arm": {
+      "n": 8,
+      "mean_cm": 12.16,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right forearm": {
+      "n": 8,
+      "mean_cm": 18.46,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right hand": {
+      "n": 8,
+      "mean_cm": 8.66,
+      "within5": 0.125,
+      "within10": 0.625
+     },
+     "left thigh": {
+      "n": 8,
+      "mean_cm": 18.85,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shin": {
+      "n": 8,
+      "mean_cm": 19.84,
+      "within5": 0.125,
+      "within10": 0.375
+     },
+     "left foot": {
+      "n": 8,
+      "mean_cm": 13.03,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "right thigh": {
+      "n": 8,
+      "mean_cm": 20.19,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right shin": {
+      "n": 8,
+      "mean_cm": 18.46,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "right foot": {
+      "n": 8,
+      "mean_cm": 21.65,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "forehead": {
+      "n": 8,
+      "mean_cm": 10.32,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "nose": {
+      "n": 8,
+      "mean_cm": 9.33,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "mouth": {
+      "n": 8,
+      "mean_cm": 7.49,
+      "within5": 0.5,
+      "within10": 0.75
+     },
+     "chin": {
+      "n": 8,
+      "mean_cm": 5.5,
+      "within5": 0.625,
+      "within10": 0.75
+     },
+     "left cheek": {
+      "n": 8,
+      "mean_cm": 5.68,
+      "within5": 0.5,
+      "within10": 1.0
+     },
+     "left hip": {
+      "n": 8,
+      "mean_cm": 29.98,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shoulder": {
+      "n": 8,
+      "mean_cm": 18.25,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left wrist": {
+      "n": 8,
+      "mean_cm": 10.19,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "left palm": {
+      "n": 8,
+      "mean_cm": 12.26,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "back of left hand": {
+      "n": 8,
+      "mean_cm": 10.16,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "left index finger": {
+      "n": 8,
+      "mean_cm": 10.79,
+      "within5": 0.125,
+      "within10": 0.375
+     },
+     "left calf": {
+      "n": 8,
+      "mean_cm": 12.4,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "left ankle": {
+      "n": 8,
+      "mean_cm": 16.78,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "left toes": {
+      "n": 8,
+      "mean_cm": 17.43,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "left heel": {
+      "n": 8,
+      "mean_cm": 23.82,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right cheek": {
+      "n": 8,
+      "mean_cm": 7.18,
+      "within5": 0.25,
+      "within10": 0.625
+     },
+     "right hip": {
+      "n": 8,
+      "mean_cm": 17.26,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right shoulder": {
+      "n": 8,
+      "mean_cm": 13.42,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right wrist": {
+      "n": 8,
+      "mean_cm": 8.85,
+      "within5": 0.25,
+      "within10": 0.625
+     },
+     "right palm": {
+      "n": 8,
+      "mean_cm": 9.4,
+      "within5": 0.125,
+      "within10": 0.5
+     },
+     "back of right hand": {
+      "n": 8,
+      "mean_cm": 8.89,
+      "within5": 0.125,
+      "within10": 0.625
+     },
+     "right index finger": {
+      "n": 8,
+      "mean_cm": 10.59,
+      "within5": 0.0,
+      "within10": 0.5
+     },
+     "right calf": {
+      "n": 8,
+      "mean_cm": 16.51,
+      "within5": 0.25,
+      "within10": 0.25
+     },
+     "right ankle": {
+      "n": 8,
+      "mean_cm": 30.47,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right toes": {
+      "n": 8,
+      "mean_cm": 17.27,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right heel": {
+      "n": 8,
+      "mean_cm": 33.87,
+      "within5": 0.0,
+      "within10": 0.0
+     }
+    }
+   }
+  },
+  "q8b_rand": {
+   "iters": 1250,
+   "train_minutes": 240.9,
+   "held": {
+    "n": 320,
+    "nparts": 10,
+    "mean_cm": 22.27,
+    "mean_cm_ci": [
+     16.8915,
+     27.4639
+    ],
+    "within5": 0.0437,
+    "within5_ci": [
+     0.0,
+     0.1
+    ],
+    "within10": 0.1437,
+    "within10_ci": [
+     0.0,
+     0.3188
+    ],
+    "per_part": {
+     "back of head": {
+      "n": 32,
+      "mean_cm": 34.95,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ear": {
+      "n": 32,
+      "mean_cm": 24.18,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left elbow": {
+      "n": 32,
+      "mean_cm": 31.35,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left thumb": {
+      "n": 32,
+      "mean_cm": 11.72,
+      "within5": 0.188,
+      "within10": 0.344
+     },
+     "left knee": {
+      "n": 32,
+      "mean_cm": 20.06,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right ear": {
+      "n": 32,
+      "mean_cm": 26.59,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right elbow": {
+      "n": 32,
+      "mean_cm": 29.81,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right thumb": {
+      "n": 32,
+      "mean_cm": 13.17,
+      "within5": 0.062,
+      "within10": 0.312
+     },
+     "right knee": {
+      "n": 32,
+      "mean_cm": 22.77,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "navel": {
+      "n": 32,
+      "mean_cm": 8.04,
+      "within5": 0.188,
+      "within10": 0.781
+     }
+    }
+   },
+   "seen": {
+    "n": 344,
+    "nparts": 43,
+    "mean_cm": 19.94,
+    "mean_cm_ci": [
+     17.4006,
+     22.663
+    ],
+    "within5": 0.061,
+    "within5_ci": [
+     0.0262,
+     0.1017
+    ],
+    "within10": 0.1773,
+    "within10_ci": [
+     0.0988,
+     0.2645
+    ],
+    "per_part": {
+     "head": {
+      "n": 8,
+      "mean_cm": 25.61,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "chest": {
+      "n": 8,
+      "mean_cm": 16.26,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "belly": {
+      "n": 8,
+      "mean_cm": 11.14,
+      "within5": 0.0,
+      "within10": 0.5
+     },
+     "waist": {
+      "n": 8,
+      "mean_cm": 14.18,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "hips": {
+      "n": 8,
+      "mean_cm": 16.99,
+      "within5": 0.125,
+      "within10": 0.125
+     },
+     "left upper arm": {
+      "n": 8,
+      "mean_cm": 23.04,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left forearm": {
+      "n": 8,
+      "mean_cm": 18.49,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "left hand": {
+      "n": 8,
+      "mean_cm": 10.16,
+      "within5": 0.25,
+      "within10": 0.5
+     },
+     "right upper arm": {
+      "n": 8,
+      "mean_cm": 22.81,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right forearm": {
+      "n": 8,
+      "mean_cm": 23.65,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right hand": {
+      "n": 8,
+      "mean_cm": 11.8,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "left thigh": {
+      "n": 8,
+      "mean_cm": 22.06,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shin": {
+      "n": 8,
+      "mean_cm": 24.42,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left foot": {
+      "n": 8,
+      "mean_cm": 29.64,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right thigh": {
+      "n": 8,
+      "mean_cm": 11.2,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "right shin": {
+      "n": 8,
+      "mean_cm": 25.05,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right foot": {
+      "n": 8,
+      "mean_cm": 38.4,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "forehead": {
+      "n": 8,
+      "mean_cm": 22.1,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "nose": {
+      "n": 8,
+      "mean_cm": 5.77,
+      "within5": 0.375,
+      "within10": 1.0
+     },
+     "mouth": {
+      "n": 8,
+      "mean_cm": 9.31,
+      "within5": 0.375,
+      "within10": 0.625
+     },
+     "chin": {
+      "n": 8,
+      "mean_cm": 8.65,
+      "within5": 0.25,
+      "within10": 0.5
+     },
+     "left cheek": {
+      "n": 8,
+      "mean_cm": 11.4,
+      "within5": 0.125,
+      "within10": 0.5
+     },
+     "left hip": {
+      "n": 8,
+      "mean_cm": 33.17,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shoulder": {
+      "n": 8,
+      "mean_cm": 24.83,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left wrist": {
+      "n": 8,
+      "mean_cm": 16.55,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "left palm": {
+      "n": 8,
+      "mean_cm": 12.64,
+      "within5": 0.125,
+      "within10": 0.5
+     },
+     "back of left hand": {
+      "n": 8,
+      "mean_cm": 16.4,
+      "within5": 0.125,
+      "within10": 0.375
+     },
+     "left index finger": {
+      "n": 8,
+      "mean_cm": 14.06,
+      "within5": 0.25,
+      "within10": 0.25
+     },
+     "left calf": {
+      "n": 8,
+      "mean_cm": 20.53,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ankle": {
+      "n": 8,
+      "mean_cm": 28.95,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left toes": {
+      "n": 8,
+      "mean_cm": 28.7,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left heel": {
+      "n": 8,
+      "mean_cm": 30.62,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right cheek": {
+      "n": 8,
+      "mean_cm": 11.18,
+      "within5": 0.25,
+      "within10": 0.375
+     },
+     "right hip": {
+      "n": 8,
+      "mean_cm": 21.18,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right shoulder": {
+      "n": 8,
+      "mean_cm": 27.7,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right wrist": {
+      "n": 8,
+      "mean_cm": 14.44,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "right palm": {
+      "n": 8,
+      "mean_cm": 14.77,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "back of right hand": {
+      "n": 8,
+      "mean_cm": 10.79,
+      "within5": 0.125,
+      "within10": 0.5
+     },
+     "right index finger": {
+      "n": 8,
+      "mean_cm": 15.29,
+      "within5": 0.25,
+      "within10": 0.25
+     },
+     "right calf": {
+      "n": 8,
+      "mean_cm": 16.06,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right ankle": {
+      "n": 8,
+      "mean_cm": 28.0,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right toes": {
+      "n": 8,
+      "mean_cm": 46.5,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right heel": {
+      "n": 8,
+      "mean_cm": 23.13,
+      "within5": 0.0,
+      "within10": 0.0
+     }
+    }
+   }
+  },
+  "q8b_room": {
+   "iters": 1250,
+   "train_minutes": 225.0,
+   "held": {
+    "n": 320,
+    "nparts": 10,
+    "mean_cm": 18.21,
+    "mean_cm_ci": [
+     14.4236,
+     22.2887
+    ],
+    "within5": 0.0031,
+    "within5_ci": [
+     0.0,
+     0.0125
+    ],
+    "within10": 0.1219,
+    "within10_ci": [
+     0.0156,
+     0.2719
+    ],
+    "per_part": {
+     "back of head": {
+      "n": 32,
+      "mean_cm": 18.04,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ear": {
+      "n": 32,
+      "mean_cm": 14.52,
+      "within5": 0.0,
+      "within10": 0.062
+     },
+     "left elbow": {
+      "n": 32,
+      "mean_cm": 20.67,
+      "within5": 0.0,
+      "within10": 0.031
+     },
+     "left thumb": {
+      "n": 32,
+      "mean_cm": 10.04,
+      "within5": 0.0,
+      "within10": 0.656
+     },
+     "left knee": {
+      "n": 32,
+      "mean_cm": 23.34,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right ear": {
+      "n": 32,
+      "mean_cm": 13.45,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right elbow": {
+      "n": 32,
+      "mean_cm": 23.11,
+      "within5": 0.0,
+      "within10": 0.062
+     },
+     "right thumb": {
+      "n": 32,
+      "mean_cm": 10.59,
+      "within5": 0.031,
+      "within10": 0.375
+     },
+     "right knee": {
+      "n": 32,
+      "mean_cm": 31.89,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "navel": {
+      "n": 32,
+      "mean_cm": 16.46,
+      "within5": 0.0,
+      "within10": 0.031
+     }
+    }
+   },
+   "seen": {
+    "n": 344,
+    "nparts": 43,
+    "mean_cm": 12.64,
+    "mean_cm_ci": [
+     11.1452,
+     14.1693
+    ],
+    "within5": 0.0843,
+    "within5_ci": [
+     0.0407,
+     0.1337
+    ],
+    "within10": 0.4302,
+    "within10_ci": [
+     0.3255,
+     0.5378
+    ],
+    "per_part": {
+     "head": {
+      "n": 8,
+      "mean_cm": 7.71,
+      "within5": 0.125,
+      "within10": 0.875
+     },
+     "chest": {
+      "n": 8,
+      "mean_cm": 11.69,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "belly": {
+      "n": 8,
+      "mean_cm": 7.34,
+      "within5": 0.125,
+      "within10": 0.875
+     },
+     "waist": {
+      "n": 8,
+      "mean_cm": 16.43,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "hips": {
+      "n": 8,
+      "mean_cm": 15.84,
+      "within5": 0.125,
+      "within10": 0.25
+     },
+     "left upper arm": {
+      "n": 8,
+      "mean_cm": 10.87,
+      "within5": 0.25,
+      "within10": 0.375
+     },
+     "left forearm": {
+      "n": 8,
+      "mean_cm": 8.75,
+      "within5": 0.0,
+      "within10": 0.75
+     },
+     "left hand": {
+      "n": 8,
+      "mean_cm": 7.12,
+      "within5": 0.5,
+      "within10": 0.75
+     },
+     "right upper arm": {
+      "n": 8,
+      "mean_cm": 12.96,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "right forearm": {
+      "n": 8,
+      "mean_cm": 12.82,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "right hand": {
+      "n": 8,
+      "mean_cm": 8.2,
+      "within5": 0.0,
+      "within10": 0.875
+     },
+     "left thigh": {
+      "n": 8,
+      "mean_cm": 17.8,
+      "within5": 0.125,
+      "within10": 0.125
+     },
+     "left shin": {
+      "n": 8,
+      "mean_cm": 13.83,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "left foot": {
+      "n": 8,
+      "mean_cm": 14.18,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "right thigh": {
+      "n": 8,
+      "mean_cm": 12.72,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "right shin": {
+      "n": 8,
+      "mean_cm": 14.57,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right foot": {
+      "n": 8,
+      "mean_cm": 19.5,
+      "within5": 0.125,
+      "within10": 0.125
+     },
+     "forehead": {
+      "n": 8,
+      "mean_cm": 8.72,
+      "within5": 0.0,
+      "within10": 0.75
+     },
+     "nose": {
+      "n": 8,
+      "mean_cm": 5.65,
+      "within5": 0.375,
+      "within10": 1.0
+     },
+     "mouth": {
+      "n": 8,
+      "mean_cm": 7.71,
+      "within5": 0.25,
+      "within10": 0.75
+     },
+     "chin": {
+      "n": 8,
+      "mean_cm": 7.08,
+      "within5": 0.25,
+      "within10": 0.875
+     },
+     "left cheek": {
+      "n": 8,
+      "mean_cm": 9.12,
+      "within5": 0.0,
+      "within10": 0.75
+     },
+     "left hip": {
+      "n": 8,
+      "mean_cm": 25.8,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shoulder": {
+      "n": 8,
+      "mean_cm": 17.81,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left wrist": {
+      "n": 8,
+      "mean_cm": 11.59,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "left palm": {
+      "n": 8,
+      "mean_cm": 8.32,
+      "within5": 0.0,
+      "within10": 0.875
+     },
+     "back of left hand": {
+      "n": 8,
+      "mean_cm": 9.89,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "left index finger": {
+      "n": 8,
+      "mean_cm": 6.79,
+      "within5": 0.375,
+      "within10": 0.875
+     },
+     "left calf": {
+      "n": 8,
+      "mean_cm": 15.96,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ankle": {
+      "n": 8,
+      "mean_cm": 17.05,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "left toes": {
+      "n": 8,
+      "mean_cm": 17.99,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left heel": {
+      "n": 8,
+      "mean_cm": 17.77,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right cheek": {
+      "n": 8,
+      "mean_cm": 6.63,
+      "within5": 0.375,
+      "within10": 0.875
+     },
+     "right hip": {
+      "n": 8,
+      "mean_cm": 16.26,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right shoulder": {
+      "n": 8,
+      "mean_cm": 20.8,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right wrist": {
+      "n": 8,
+      "mean_cm": 8.0,
+      "within5": 0.25,
+      "within10": 0.875
+     },
+     "right palm": {
+      "n": 8,
+      "mean_cm": 9.45,
+      "within5": 0.125,
+      "within10": 0.5
+     },
+     "back of right hand": {
+      "n": 8,
+      "mean_cm": 9.05,
+      "within5": 0.0,
+      "within10": 0.75
+     },
+     "right index finger": {
+      "n": 8,
+      "mean_cm": 9.11,
+      "within5": 0.25,
+      "within10": 0.625
+     },
+     "right calf": {
+      "n": 8,
+      "mean_cm": 14.04,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right ankle": {
+      "n": 8,
+      "mean_cm": 17.11,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "right toes": {
+      "n": 8,
+      "mean_cm": 22.35,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right heel": {
+      "n": 8,
+      "mean_cm": 10.92,
+      "within5": 0.0,
+      "within10": 0.375
+     }
+    }
+   }
+  },
+  "q8b_s1": {
+   "iters": 1250,
+   "train_minutes": 390.1,
+   "held": {
+    "n": 320,
+    "nparts": 10,
+    "mean_cm": 17.35,
+    "mean_cm_ci": [
+     13.1798,
+     21.5782
+    ],
+    "within5": 0.0531,
+    "within5_ci": [
+     0.0094,
+     0.1094
+    ],
+    "within10": 0.1875,
+    "within10_ci": [
+     0.0312,
+     0.3656
+    ],
+    "per_part": {
+     "back of head": {
+      "n": 32,
+      "mean_cm": 17.26,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ear": {
+      "n": 32,
+      "mean_cm": 10.2,
+      "within5": 0.125,
+      "within10": 0.344
+     },
+     "left elbow": {
+      "n": 32,
+      "mean_cm": 21.39,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left thumb": {
+      "n": 32,
+      "mean_cm": 8.37,
+      "within5": 0.094,
+      "within10": 0.75
+     },
+     "left knee": {
+      "n": 32,
+      "mean_cm": 27.01,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right ear": {
+      "n": 32,
+      "mean_cm": 13.4,
+      "within5": 0.0,
+      "within10": 0.031
+     },
+     "right elbow": {
+      "n": 32,
+      "mean_cm": 22.83,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right thumb": {
+      "n": 32,
+      "mean_cm": 8.73,
+      "within5": 0.219,
+      "within10": 0.625
+     },
+     "right knee": {
+      "n": 32,
+      "mean_cm": 28.4,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "navel": {
+      "n": 32,
+      "mean_cm": 15.88,
+      "within5": 0.094,
+      "within10": 0.125
+     }
+    }
+   },
+   "seen": {
+    "n": 344,
+    "nparts": 43,
+    "mean_cm": 9.82,
+    "mean_cm_ci": [
+     8.3612,
+     11.4172
+    ],
+    "within5": 0.2326,
+    "within5_ci": [
+     0.1483,
+     0.3198
+    ],
+    "within10": 0.5843,
+    "within10_ci": [
+     0.4738,
+     0.689
+    ],
+    "per_part": {
+     "head": {
+      "n": 8,
+      "mean_cm": 6.32,
+      "within5": 0.375,
+      "within10": 1.0
+     },
+     "chest": {
+      "n": 8,
+      "mean_cm": 5.45,
+      "within5": 0.25,
+      "within10": 1.0
+     },
+     "belly": {
+      "n": 8,
+      "mean_cm": 2.57,
+      "within5": 1.0,
+      "within10": 1.0
+     },
+     "waist": {
+      "n": 8,
+      "mean_cm": 11.52,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "hips": {
+      "n": 8,
+      "mean_cm": 7.64,
+      "within5": 0.125,
+      "within10": 0.875
+     },
+     "left upper arm": {
+      "n": 8,
+      "mean_cm": 9.82,
+      "within5": 0.125,
+      "within10": 0.625
+     },
+     "left forearm": {
+      "n": 8,
+      "mean_cm": 9.13,
+      "within5": 0.125,
+      "within10": 0.625
+     },
+     "left hand": {
+      "n": 8,
+      "mean_cm": 5.27,
+      "within5": 0.625,
+      "within10": 1.0
+     },
+     "right upper arm": {
+      "n": 8,
+      "mean_cm": 11.13,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "right forearm": {
+      "n": 8,
+      "mean_cm": 13.34,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "right hand": {
+      "n": 8,
+      "mean_cm": 4.88,
+      "within5": 0.5,
+      "within10": 1.0
+     },
+     "left thigh": {
+      "n": 8,
+      "mean_cm": 12.53,
+      "within5": 0.125,
+      "within10": 0.375
+     },
+     "left shin": {
+      "n": 8,
+      "mean_cm": 13.02,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "left foot": {
+      "n": 8,
+      "mean_cm": 9.28,
+      "within5": 0.125,
+      "within10": 0.625
+     },
+     "right thigh": {
+      "n": 8,
+      "mean_cm": 13.72,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right shin": {
+      "n": 8,
+      "mean_cm": 19.17,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right foot": {
+      "n": 8,
+      "mean_cm": 8.51,
+      "within5": 0.25,
+      "within10": 0.625
+     },
+     "forehead": {
+      "n": 8,
+      "mean_cm": 4.73,
+      "within5": 0.625,
+      "within10": 0.875
+     },
+     "nose": {
+      "n": 8,
+      "mean_cm": 4.38,
+      "within5": 0.625,
+      "within10": 1.0
+     },
+     "mouth": {
+      "n": 8,
+      "mean_cm": 4.1,
+      "within5": 0.625,
+      "within10": 1.0
+     },
+     "chin": {
+      "n": 8,
+      "mean_cm": 3.46,
+      "within5": 1.0,
+      "within10": 1.0
+     },
+     "left cheek": {
+      "n": 8,
+      "mean_cm": 6.91,
+      "within5": 0.0,
+      "within10": 0.875
+     },
+     "left hip": {
+      "n": 8,
+      "mean_cm": 27.5,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shoulder": {
+      "n": 8,
+      "mean_cm": 18.75,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left wrist": {
+      "n": 8,
+      "mean_cm": 8.08,
+      "within5": 0.125,
+      "within10": 0.75
+     },
+     "left palm": {
+      "n": 8,
+      "mean_cm": 5.12,
+      "within5": 0.625,
+      "within10": 1.0
+     },
+     "back of left hand": {
+      "n": 8,
+      "mean_cm": 8.28,
+      "within5": 0.25,
+      "within10": 0.75
+     },
+     "left index finger": {
+      "n": 8,
+      "mean_cm": 6.75,
+      "within5": 0.25,
+      "within10": 0.875
+     },
+     "left calf": {
+      "n": 8,
+      "mean_cm": 12.91,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "left ankle": {
+      "n": 8,
+      "mean_cm": 9.83,
+      "within5": 0.375,
+      "within10": 0.5
+     },
+     "left toes": {
+      "n": 8,
+      "mean_cm": 9.96,
+      "within5": 0.125,
+      "within10": 0.375
+     },
+     "left heel": {
+      "n": 8,
+      "mean_cm": 11.47,
+      "within5": 0.0,
+      "within10": 0.5
+     },
+     "right cheek": {
+      "n": 8,
+      "mean_cm": 6.44,
+      "within5": 0.125,
+      "within10": 1.0
+     },
+     "right hip": {
+      "n": 8,
+      "mean_cm": 9.56,
+      "within5": 0.375,
+      "within10": 0.5
+     },
+     "right shoulder": {
+      "n": 8,
+      "mean_cm": 15.39,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right wrist": {
+      "n": 8,
+      "mean_cm": 9.52,
+      "within5": 0.25,
+      "within10": 0.5
+     },
+     "right palm": {
+      "n": 8,
+      "mean_cm": 7.56,
+      "within5": 0.25,
+      "within10": 0.75
+     },
+     "back of right hand": {
+      "n": 8,
+      "mean_cm": 9.26,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "right index finger": {
+      "n": 8,
+      "mean_cm": 5.37,
+      "within5": 0.5,
+      "within10": 0.875
+     },
+     "right calf": {
+      "n": 8,
+      "mean_cm": 15.4,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right ankle": {
+      "n": 8,
+      "mean_cm": 14.16,
+      "within5": 0.125,
+      "within10": 0.25
+     },
+     "right toes": {
+      "n": 8,
+      "mean_cm": 12.77,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right heel": {
+      "n": 8,
+      "mean_cm": 11.18,
+      "within5": 0.125,
+      "within10": 0.375
+     }
+    }
+   }
+  },
+  "q8b_shuf": {
+   "iters": 1250,
+   "train_minutes": 225.0,
+   "held": {
+    "n": 320,
+    "nparts": 10,
+    "mean_cm": 23.87,
+    "mean_cm_ci": [
+     18.6977,
+     29.7566
+    ],
+    "within5": 0.0094,
+    "within5_ci": [
+     0.0,
+     0.0281
+    ],
+    "within10": 0.0375,
+    "within10_ci": [
+     0.0031,
+     0.0969
+    ],
+    "per_part": {
+     "back of head": {
+      "n": 32,
+      "mean_cm": 20.85,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ear": {
+      "n": 32,
+      "mean_cm": 14.95,
+      "within5": 0.0,
+      "within10": 0.031
+     },
+     "left elbow": {
+      "n": 32,
+      "mean_cm": 31.98,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left thumb": {
+      "n": 32,
+      "mean_cm": 13.95,
+      "within5": 0.062,
+      "within10": 0.25
+     },
+     "left knee": {
+      "n": 32,
+      "mean_cm": 44.0,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right ear": {
+      "n": 32,
+      "mean_cm": 19.79,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right elbow": {
+      "n": 32,
+      "mean_cm": 33.49,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right thumb": {
+      "n": 32,
+      "mean_cm": 16.4,
+      "within5": 0.0,
+      "within10": 0.062
+     },
+     "right knee": {
+      "n": 32,
+      "mean_cm": 21.2,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "navel": {
+      "n": 32,
+      "mean_cm": 22.08,
+      "within5": 0.031,
+      "within10": 0.031
+     }
+    }
+   },
+   "seen": {
+    "n": 344,
+    "nparts": 43,
+    "mean_cm": 22.2,
+    "mean_cm_ci": [
+     19.097,
+     25.3612
+    ],
+    "within5": 0.0116,
+    "within5_ci": [
+     0.0,
+     0.0291
+    ],
+    "within10": 0.1279,
+    "within10_ci": [
+     0.0756,
+     0.186
+    ],
+    "per_part": {
+     "head": {
+      "n": 8,
+      "mean_cm": 13.9,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "chest": {
+      "n": 8,
+      "mean_cm": 10.72,
+      "within5": 0.125,
+      "within10": 0.25
+     },
+     "belly": {
+      "n": 8,
+      "mean_cm": 15.8,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "waist": {
+      "n": 8,
+      "mean_cm": 27.06,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "hips": {
+      "n": 8,
+      "mean_cm": 25.89,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left upper arm": {
+      "n": 8,
+      "mean_cm": 22.56,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left forearm": {
+      "n": 8,
+      "mean_cm": 15.16,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left hand": {
+      "n": 8,
+      "mean_cm": 11.9,
+      "within5": 0.0,
+      "within10": 0.625
+     },
+     "right upper arm": {
+      "n": 8,
+      "mean_cm": 20.06,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right forearm": {
+      "n": 8,
+      "mean_cm": 23.43,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right hand": {
+      "n": 8,
+      "mean_cm": 12.62,
+      "within5": 0.125,
+      "within10": 0.25
+     },
+     "left thigh": {
+      "n": 8,
+      "mean_cm": 19.42,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "left shin": {
+      "n": 8,
+      "mean_cm": 33.92,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left foot": {
+      "n": 8,
+      "mean_cm": 43.71,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right thigh": {
+      "n": 8,
+      "mean_cm": 14.84,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "right shin": {
+      "n": 8,
+      "mean_cm": 30.83,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right foot": {
+      "n": 8,
+      "mean_cm": 46.45,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "forehead": {
+      "n": 8,
+      "mean_cm": 17.48,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "nose": {
+      "n": 8,
+      "mean_cm": 18.19,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "mouth": {
+      "n": 8,
+      "mean_cm": 10.02,
+      "within5": 0.0,
+      "within10": 0.5
+     },
+     "chin": {
+      "n": 8,
+      "mean_cm": 12.27,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "left cheek": {
+      "n": 8,
+      "mean_cm": 10.47,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "left hip": {
+      "n": 8,
+      "mean_cm": 33.27,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shoulder": {
+      "n": 8,
+      "mean_cm": 28.09,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left wrist": {
+      "n": 8,
+      "mean_cm": 18.43,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "left palm": {
+      "n": 8,
+      "mean_cm": 12.73,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "back of left hand": {
+      "n": 8,
+      "mean_cm": 11.84,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "left index finger": {
+      "n": 8,
+      "mean_cm": 13.06,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "left calf": {
+      "n": 8,
+      "mean_cm": 21.88,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ankle": {
+      "n": 8,
+      "mean_cm": 39.26,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left toes": {
+      "n": 8,
+      "mean_cm": 26.42,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left heel": {
+      "n": 8,
+      "mean_cm": 38.67,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right cheek": {
+      "n": 8,
+      "mean_cm": 12.73,
+      "within5": 0.125,
+      "within10": 0.25
+     },
+     "right hip": {
+      "n": 8,
+      "mean_cm": 22.43,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right shoulder": {
+      "n": 8,
+      "mean_cm": 25.55,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right wrist": {
+      "n": 8,
+      "mean_cm": 14.99,
+      "within5": 0.125,
+      "within10": 0.25
+     },
+     "right palm": {
+      "n": 8,
+      "mean_cm": 14.59,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "back of right hand": {
+      "n": 8,
+      "mean_cm": 13.38,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "right index finger": {
+      "n": 8,
+      "mean_cm": 14.5,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right calf": {
+      "n": 8,
+      "mean_cm": 18.43,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right ankle": {
+      "n": 8,
+      "mean_cm": 32.72,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right toes": {
+      "n": 8,
+      "mean_cm": 49.01,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right heel": {
+      "n": 8,
+      "mean_cm": 36.05,
+      "within5": 0.0,
+      "within10": 0.0
+     }
+    }
+   }
+  },
+  "q8b_shuf_s1": {
+   "iters": 1250,
+   "train_minutes": 390.2,
+   "held": {
+    "n": 320,
+    "nparts": 10,
+    "mean_cm": 22.37,
+    "mean_cm_ci": [
+     18.2629,
+     26.7907
+    ],
+    "within5": 0.0156,
+    "within5_ci": [
+     0.0,
+     0.0437
+    ],
+    "within10": 0.0437,
+    "within10_ci": [
+     0.0,
+     0.1031
+    ],
+    "per_part": {
+     "back of head": {
+      "n": 32,
+      "mean_cm": 23.75,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ear": {
+      "n": 32,
+      "mean_cm": 19.89,
+      "within5": 0.0,
+      "within10": 0.062
+     },
+     "left elbow": {
+      "n": 32,
+      "mean_cm": 31.01,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left thumb": {
+      "n": 32,
+      "mean_cm": 13.41,
+      "within5": 0.094,
+      "within10": 0.156
+     },
+     "left knee": {
+      "n": 32,
+      "mean_cm": 17.83,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right ear": {
+      "n": 32,
+      "mean_cm": 27.86,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right elbow": {
+      "n": 32,
+      "mean_cm": 22.67,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right thumb": {
+      "n": 32,
+      "mean_cm": 12.95,
+      "within5": 0.062,
+      "within10": 0.219
+     },
+     "right knee": {
+      "n": 32,
+      "mean_cm": 35.45,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "navel": {
+      "n": 32,
+      "mean_cm": 18.89,
+      "within5": 0.0,
+      "within10": 0.0
+     }
+    }
+   },
+   "seen": {
+    "n": 344,
+    "nparts": 43,
+    "mean_cm": 21.54,
+    "mean_cm_ci": [
+     18.7505,
+     24.5368
+    ],
+    "within5": 0.0291,
+    "within5_ci": [
+     0.0087,
+     0.0581
+    ],
+    "within10": 0.1279,
+    "within10_ci": [
+     0.0698,
+     0.1977
+    ],
+    "per_part": {
+     "head": {
+      "n": 8,
+      "mean_cm": 13.65,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "chest": {
+      "n": 8,
+      "mean_cm": 10.95,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "belly": {
+      "n": 8,
+      "mean_cm": 8.83,
+      "within5": 0.125,
+      "within10": 0.625
+     },
+     "waist": {
+      "n": 8,
+      "mean_cm": 24.66,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "hips": {
+      "n": 8,
+      "mean_cm": 25.72,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left upper arm": {
+      "n": 8,
+      "mean_cm": 19.41,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "left forearm": {
+      "n": 8,
+      "mean_cm": 21.84,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left hand": {
+      "n": 8,
+      "mean_cm": 13.5,
+      "within5": 0.125,
+      "within10": 0.125
+     },
+     "right upper arm": {
+      "n": 8,
+      "mean_cm": 14.55,
+      "within5": 0.125,
+      "within10": 0.5
+     },
+     "right forearm": {
+      "n": 8,
+      "mean_cm": 11.03,
+      "within5": 0.25,
+      "within10": 0.625
+     },
+     "right hand": {
+      "n": 8,
+      "mean_cm": 15.17,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left thigh": {
+      "n": 8,
+      "mean_cm": 19.27,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shin": {
+      "n": 8,
+      "mean_cm": 25.01,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left foot": {
+      "n": 8,
+      "mean_cm": 27.7,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right thigh": {
+      "n": 8,
+      "mean_cm": 26.72,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right shin": {
+      "n": 8,
+      "mean_cm": 29.57,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right foot": {
+      "n": 8,
+      "mean_cm": 35.37,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "forehead": {
+      "n": 8,
+      "mean_cm": 20.38,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "nose": {
+      "n": 8,
+      "mean_cm": 17.67,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "mouth": {
+      "n": 8,
+      "mean_cm": 12.2,
+      "within5": 0.25,
+      "within10": 0.375
+     },
+     "chin": {
+      "n": 8,
+      "mean_cm": 13.11,
+      "within5": 0.0,
+      "within10": 0.375
+     },
+     "left cheek": {
+      "n": 8,
+      "mean_cm": 19.82,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "left hip": {
+      "n": 8,
+      "mean_cm": 26.58,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left shoulder": {
+      "n": 8,
+      "mean_cm": 27.46,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left wrist": {
+      "n": 8,
+      "mean_cm": 19.11,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left palm": {
+      "n": 8,
+      "mean_cm": 14.23,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "back of left hand": {
+      "n": 8,
+      "mean_cm": 12.57,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "left index finger": {
+      "n": 8,
+      "mean_cm": 15.32,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "left calf": {
+      "n": 8,
+      "mean_cm": 21.94,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left ankle": {
+      "n": 8,
+      "mean_cm": 35.27,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left toes": {
+      "n": 8,
+      "mean_cm": 26.8,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "left heel": {
+      "n": 8,
+      "mean_cm": 37.84,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right cheek": {
+      "n": 8,
+      "mean_cm": 17.65,
+      "within5": 0.0,
+      "within10": 0.125
+     },
+     "right hip": {
+      "n": 8,
+      "mean_cm": 24.5,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right shoulder": {
+      "n": 8,
+      "mean_cm": 19.98,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right wrist": {
+      "n": 8,
+      "mean_cm": 10.29,
+      "within5": 0.125,
+      "within10": 0.375
+     },
+     "right palm": {
+      "n": 8,
+      "mean_cm": 12.4,
+      "within5": 0.125,
+      "within10": 0.25
+     },
+     "back of right hand": {
+      "n": 8,
+      "mean_cm": 13.21,
+      "within5": 0.0,
+      "within10": 0.25
+     },
+     "right index finger": {
+      "n": 8,
+      "mean_cm": 12.85,
+      "within5": 0.125,
+      "within10": 0.375
+     },
+     "right calf": {
+      "n": 8,
+      "mean_cm": 19.61,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right ankle": {
+      "n": 8,
+      "mean_cm": 38.71,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right toes": {
+      "n": 8,
+      "mean_cm": 44.84,
+      "within5": 0.0,
+      "within10": 0.0
+     },
+     "right heel": {
+      "n": 8,
+      "mean_cm": 48.83,
+      "within5": 0.0,
+      "within10": 0.0
+     }
+    }
+   }
+  }
+ },
+ "vs_null": {
+  "q8b - q8b_shuf": {
+   "held": {
+    "n": 320,
+    "mean_cm_diff": -6.61,
+    "mean_cm_diff_ci": [
+     -11.7991,
+     -2.8336
+    ],
+    "within5_diff": 0.0156,
+    "within5_diff_ci": [
+     -0.0094,
+     0.05
+    ],
+    "within10_diff": 0.075,
+    "within10_diff_ci": [
+     0.0125,
+     0.1437
+    ],
+    "parts_closer_than_null": 10,
+    "per_part": {
+     "back of head": {
+      "mean_cm_diff": -1.61,
+      "mean_cm_diff_ci": [
+       -3.4042,
+       0.093
+      ],
+      "within10_diff": 0.0
+     },
+     "left ear": {
+      "mean_cm_diff": -0.59,
+      "mean_cm_diff_ci": [
+       -2.0078,
+       0.8673
+      ],
+      "within10_diff": 0.0
+     },
+     "left elbow": {
+      "mean_cm_diff": -8.53,
+      "mean_cm_diff_ci": [
+       -11.8071,
+       -5.4056
+      ],
+      "within10_diff": 0.0
+     },
+     "left thumb": {
+      "mean_cm_diff": -1.5,
+      "mean_cm_diff_ci": [
+       -4.1068,
+       1.1113
+      ],
+      "within10_diff": 0.0
+     },
+     "left knee": {
+      "mean_cm_diff": -25.46,
+      "mean_cm_diff_ci": [
+       -31.3039,
+       -18.6962
+      ],
+      "within10_diff": 0.094
+     },
+     "right ear": {
+      "mean_cm_diff": -6.14,
+      "mean_cm_diff_ci": [
+       -8.0319,
+       -4.2058
+      ],
+      "within10_diff": 0.125
+     },
+     "right elbow": {
+      "mean_cm_diff": -8.49,
+      "mean_cm_diff_ci": [
+       -11.0195,
+       -6.0663
+      ],
+      "within10_diff": 0.0
+     },
+     "right thumb": {
+      "mean_cm_diff": -3.37,
+      "mean_cm_diff_ci": [
+       -5.5286,
+       -1.2967
+      ],
+      "within10_diff": 0.125
+     },
+     "right knee": {
+      "mean_cm_diff": -1.83,
+      "mean_cm_diff_ci": [
+       -5.9151,
+       2.4446
+      ],
+      "within10_diff": 0.125
+     },
+     "navel": {
+      "mean_cm_diff": -8.57,
+      "mean_cm_diff_ci": [
+       -11.2759,
+       -5.7616
+      ],
+      "within10_diff": 0.281
+     }
+    },
+    "same_episodes": true
+   },
+   "seen": {
+    "n": 344,
+    "mean_cm_diff": -8.05,
+    "mean_cm_diff_ci": [
+     -10.5734,
+     -5.7998
+    ],
+    "within5_diff": 0.0901,
+    "within5_diff_ci": [
+     0.0378,
+     0.1512
+    ],
+    "within10_diff": 0.2384,
+    "within10_diff_ci": [
+     0.1483,
+     0.3314
+    ],
+    "parts_closer_than_null": 42,
+    "per_part": {
+     "head": {
+      "mean_cm_diff": -8.25,
+      "mean_cm_diff_ci": [
+       -11.0965,
+       -5.7552
+      ],
+      "within10_diff": 0.75
+     },
+     "chest": {
+      "mean_cm_diff": -1.5,
+      "mean_cm_diff_ci": [
+       -5.3981,
+       2.7984
+      ],
+      "within10_diff": 0.375
+     },
+     "belly": {
+      "mean_cm_diff": -5.08,
+      "mean_cm_diff_ci": [
+       -6.9574,
+       -2.9608
+      ],
+      "within10_diff": 0.25
+     },
+     "waist": {
+      "mean_cm_diff": -11.28,
+      "mean_cm_diff_ci": [
+       -14.5423,
+       -7.8738
+      ],
+      "within10_diff": 0.0
+     },
+     "hips": {
+      "mean_cm_diff": -14.59,
+      "mean_cm_diff_ci": [
+       -21.0932,
+       -8.2345
+      ],
+      "within10_diff": 0.25
+     },
+     "left upper arm": {
+      "mean_cm_diff": -11.35,
+      "mean_cm_diff_ci": [
+       -14.0985,
+       -8.294
+      ],
+      "within10_diff": 0.5
+     },
+     "left forearm": {
+      "mean_cm_diff": -4.94,
+      "mean_cm_diff_ci": [
+       -6.0067,
+       -3.9505
+      ],
+      "within10_diff": 0.625
+     },
+     "left hand": {
+      "mean_cm_diff": -2.67,
+      "mean_cm_diff_ci": [
+       -4.7524,
+       0.0284
+      ],
+      "within10_diff": -0.125
+     },
+     "right upper arm": {
+      "mean_cm_diff": -7.89,
+      "mean_cm_diff_ci": [
+       -12.8425,
+       -2.3163
+      ],
+      "within10_diff": 0.0
+     },
+     "right forearm": {
+      "mean_cm_diff": -4.98,
+      "mean_cm_diff_ci": [
+       -11.49,
+       1.409
+      ],
+      "within10_diff": 0.0
+     },
+     "right hand": {
+      "mean_cm_diff": -3.96,
+      "mean_cm_diff_ci": [
+       -7.3933,
+       -0.3505
+      ],
+      "within10_diff": 0.375
+     },
+     "left thigh": {
+      "mean_cm_diff": -0.57,
+      "mean_cm_diff_ci": [
+       -5.1119,
+       4.8403
+      ],
+      "within10_diff": -0.125
+     },
+     "left shin": {
+      "mean_cm_diff": -14.09,
+      "mean_cm_diff_ci": [
+       -27.5546,
+       0.7045
+      ],
+      "within10_diff": 0.375
+     },
+     "left foot": {
+      "mean_cm_diff": -30.68,
+      "mean_cm_diff_ci": [
+       -38.1669,
+       -22.8239
+      ],
+      "within10_diff": 0.375
+     },
+     "right thigh": {
+      "mean_cm_diff": 5.35,
+      "mean_cm_diff_ci": [
+       -0.8684,
+       12.0126
+      ],
+      "within10_diff": -0.375
+     },
+     "right shin": {
+      "mean_cm_diff": -12.37,
+      "mean_cm_diff_ci": [
+       -21.1421,
+       -1.5145
+      ],
+      "within10_diff": 0.375
+     },
+     "right foot": {
+      "mean_cm_diff": -24.81,
+      "mean_cm_diff_ci": [
+       -30.0995,
+       -19.1754
+      ],
+      "within10_diff": 0.0
+     },
+     "forehead": {
+      "mean_cm_diff": -7.16,
+      "mean_cm_diff_ci": [
+       -9.173,
+       -4.7111
+      ],
+      "within10_diff": 0.625
+     },
+     "nose": {
+      "mean_cm_diff": -8.85,
+      "mean_cm_diff_ci": [
+       -11.3731,
+       -5.9821
+      ],
+      "within10_diff": 0.625
+     },
+     "mouth": {
+      "mean_cm_diff": -2.53,
+      "mean_cm_diff_ci": [
+       -5.0111,
+       0.9106
+      ],
+      "within10_diff": 0.25
+     },
+     "chin": {
+      "mean_cm_diff": -6.77,
+      "mean_cm_diff_ci": [
+       -10.2921,
+       -2.0132
+      ],
+      "within10_diff": 0.5
+     },
+     "left cheek": {
+      "mean_cm_diff": -4.78,
+      "mean_cm_diff_ci": [
+       -6.2936,
+       -3.2169
+      ],
+      "within10_diff": 0.625
+     },
+     "left hip": {
+      "mean_cm_diff": -3.29,
+      "mean_cm_diff_ci": [
+       -7.5837,
+       1.0331
+      ],
+      "within10_diff": 0.0
+     },
+     "left shoulder": {
+      "mean_cm_diff": -9.84,
+      "mean_cm_diff_ci": [
+       -13.0362,
+       -7.4944
+      ],
+      "within10_diff": 0.0
+     },
+     "left wrist": {
+      "mean_cm_diff": -8.24,
+      "mean_cm_diff_ci": [
+       -13.4199,
+       -3.4034
+      ],
+      "within10_diff": 0.5
+     },
+     "left palm": {
+      "mean_cm_diff": -0.47,
+      "mean_cm_diff_ci": [
+       -3.2609,
+       2.9796
+      ],
+      "within10_diff": 0.0
+     },
+     "back of left hand": {
+      "mean_cm_diff": -1.68,
+      "mean_cm_diff_ci": [
+       -4.8396,
+       1.6204
+      ],
+      "within10_diff": 0.25
+     },
+     "left index finger": {
+      "mean_cm_diff": -2.26,
+      "mean_cm_diff_ci": [
+       -5.9348,
+       1.789
+      ],
+      "within10_diff": 0.125
+     },
+     "left calf": {
+      "mean_cm_diff": -9.48,
+      "mean_cm_diff_ci": [
+       -14.9038,
+       -3.6547
+      ],
+      "within10_diff": 0.625
+     },
+     "left ankle": {
+      "mean_cm_diff": -22.48,
+      "mean_cm_diff_ci": [
+       -31.8941,
+       -13.0776
+      ],
+      "within10_diff": 0.25
+     },
+     "left toes": {
+      "mean_cm_diff": -8.99,
+      "mean_cm_diff_ci": [
+       -14.8079,
+       -2.6483
+      ],
+      "within10_diff": 0.125
+     },
+     "left heel": {
+      "mean_cm_diff": -14.85,
+      "mean_cm_diff_ci": [
+       -20.0798,
+       -9.3496
+      ],
+      "within10_diff": 0.0
+     },
+     "right cheek": {
+      "mean_cm_diff": -5.56,
+      "mean_cm_diff_ci": [
+       -8.9289,
+       -1.9791
+      ],
+      "within10_diff": 0.375
+     },
+     "right hip": {
+      "mean_cm_diff": -5.18,
+      "mean_cm_diff_ci": [
+       -11.9562,
+       2.5753
+      ],
+      "within10_diff": 0.0
+     },
+     "right shoulder": {
+      "mean_cm_diff": -12.13,
+      "mean_cm_diff_ci": [
+       -13.7072,
+       -10.754
+      ],
+      "within10_diff": 0.0
+     },
+     "right wrist": {
+      "mean_cm_diff": -6.14,
+      "mean_cm_diff_ci": [
+       -9.6828,
+       -2.9371
+      ],
+      "within10_diff": 0.375
+     },
+     "right palm": {
+      "mean_cm_diff": -5.19,
+      "mean_cm_diff_ci": [
+       -13.0795,
+       0.6089
+      ],
+      "within10_diff": 0.25
+     },
+     "back of right hand": {
+      "mean_cm_diff": -4.49,
+      "mean_cm_diff_ci": [
+       -7.7798,
+       -1.0582
+      ],
+      "within10_diff": 0.375
+     },
+     "right index finger": {
+      "mean_cm_diff": -3.92,
+      "mean_cm_diff_ci": [
+       -6.0688,
+       -1.4773
+      ],
+      "within10_diff": 0.375
+     },
+     "right calf": {
+      "mean_cm_diff": -1.92,
+      "mean_cm_diff_ci": [
+       -9.8318,
+       6.4742
+      ],
+      "within10_diff": 0.25
+     },
+     "right ankle": {
+      "mean_cm_diff": -2.26,
+      "mean_cm_diff_ci": [
+       -8.788,
+       4.4201
+      ],
+      "within10_diff": 0.0
+     },
+     "right toes": {
+      "mean_cm_diff": -31.74,
+      "mean_cm_diff_ci": [
+       -35.803,
+       -26.6433
+      ],
+      "within10_diff": 0.125
+     },
+     "right heel": {
+      "mean_cm_diff": -2.18,
+      "mean_cm_diff_ci": [
+       -7.8668,
+       4.9062
+      ],
+      "within10_diff": 0.0
+     }
+    },
+    "same_episodes": true
+   }
+  },
+  "q8b_rand - q8b_shuf": {
+   "held": {
+    "n": 320,
+    "mean_cm_diff": -1.6,
+    "mean_cm_diff_ci": [
+     -8.2644,
+     4.8563
+    ],
+    "within5_diff": 0.0344,
+    "within5_diff_ci": [
+     0.0,
+     0.0813
+    ],
+    "within10_diff": 0.1062,
+    "within10_diff_ci": [
+     -0.0031,
+     0.2687
+    ],
+    "parts_closer_than_null": 6,
+    "per_part": {
+     "back of head": {
+      "mean_cm_diff": 14.11,
+      "mean_cm_diff_ci": [
+       11.4612,
+       16.2438
+      ],
+      "within10_diff": 0.0
+     },
+     "left ear": {
+      "mean_cm_diff": 9.23,
+      "mean_cm_diff_ci": [
+       7.3868,
+       11.0651
+      ],
+      "within10_diff": -0.031
+     },
+     "left elbow": {
+      "mean_cm_diff": -0.64,
+      "mean_cm_diff_ci": [
+       -3.9578,
+       2.3646
+      ],
+      "within10_diff": 0.0
+     },
+     "left thumb": {
+      "mean_cm_diff": -2.23,
+      "mean_cm_diff_ci": [
+       -5.7137,
+       1.0944
+      ],
+      "within10_diff": 0.094
+     },
+     "left knee": {
+      "mean_cm_diff": -23.94,
+      "mean_cm_diff_ci": [
+       -28.7565,
+       -18.8606
+      ],
+      "within10_diff": 0.0
+     },
+     "right ear": {
+      "mean_cm_diff": 6.8,
+      "mean_cm_diff_ci": [
+       4.8013,
+       8.8004
+      ],
+      "within10_diff": 0.0
+     },
+     "right elbow": {
+      "mean_cm_diff": -3.68,
+      "mean_cm_diff_ci": [
+       -7.3621,
+       0.2994
+      ],
+      "within10_diff": 0.0
+     },
+     "right thumb": {
+      "mean_cm_diff": -3.23,
+      "mean_cm_diff_ci": [
+       -5.8276,
+       -0.7548
+      ],
+      "within10_diff": 0.25
+     },
+     "right knee": {
+      "mean_cm_diff": 1.57,
+      "mean_cm_diff_ci": [
+       -0.873,
+       3.8165
+      ],
+      "within10_diff": 0.0
+     },
+     "navel": {
+      "mean_cm_diff": -14.03,
+      "mean_cm_diff_ci": [
+       -16.5128,
+       -11.5813
+      ],
+      "within10_diff": 0.75
+     }
+    },
+    "same_episodes": true
+   },
+   "seen": {
+    "n": 344,
+    "mean_cm_diff": -2.26,
+    "mean_cm_diff_ci": [
+     -4.0372,
+     -0.487
+    ],
+    "within5_diff": 0.0494,
+    "within5_diff_ci": [
+     0.0087,
+     0.093
+    ],
+    "within10_diff": 0.0494,
+    "within10_diff_ci": [
+     -0.0233,
+     0.1279
+    ],
+    "parts_closer_than_null": 28,
+    "per_part": {
+     "head": {
+      "mean_cm_diff": 11.71,
+      "mean_cm_diff_ci": [
+       7.3871,
+       15.8293
+      ],
+      "within10_diff": -0.25
+     },
+     "chest": {
+      "mean_cm_diff": 5.55,
+      "mean_cm_diff_ci": [
+       2.3176,
+       9.0873
+      ],
+      "within10_diff": -0.25
+     },
+     "belly": {
+      "mean_cm_diff": -4.67,
+      "mean_cm_diff_ci": [
+       -8.4915,
+       -0.8835
+      ],
+      "within10_diff": 0.375
+     },
+     "waist": {
+      "mean_cm_diff": -12.87,
+      "mean_cm_diff_ci": [
+       -16.5712,
+       -8.9806
+      ],
+      "within10_diff": 0.0
+     },
+     "hips": {
+      "mean_cm_diff": -8.9,
+      "mean_cm_diff_ci": [
+       -15.1997,
+       -2.5429
+      ],
+      "within10_diff": 0.125
+     },
+     "left upper arm": {
+      "mean_cm_diff": 0.49,
+      "mean_cm_diff_ci": [
+       -3.2143,
+       3.8662
+      ],
+      "within10_diff": 0.0
+     },
+     "left forearm": {
+      "mean_cm_diff": 3.33,
+      "mean_cm_diff_ci": [
+       -1.1676,
+       7.6326
+      ],
+      "within10_diff": 0.125
+     },
+     "left hand": {
+      "mean_cm_diff": -1.74,
+      "mean_cm_diff_ci": [
+       -4.6346,
+       1.7869
+      ],
+      "within10_diff": -0.125
+     },
+     "right upper arm": {
+      "mean_cm_diff": 2.76,
+      "mean_cm_diff_ci": [
+       -2.124,
+       7.4942
+      ],
+      "within10_diff": -0.125
+     },
+     "right forearm": {
+      "mean_cm_diff": 0.21,
+      "mean_cm_diff_ci": [
+       -7.1661,
+       7.8822
+      ],
+      "within10_diff": 0.125
+     },
+     "right hand": {
+      "mean_cm_diff": -0.83,
+      "mean_cm_diff_ci": [
+       -6.0922,
+       4.5775
+      ],
+      "within10_diff": 0.375
+     },
+     "left thigh": {
+      "mean_cm_diff": 2.64,
+      "mean_cm_diff_ci": [
+       -2.3157,
+       9.2787
+      ],
+      "within10_diff": -0.125
+     },
+     "left shin": {
+      "mean_cm_diff": -9.5,
+      "mean_cm_diff_ci": [
+       -15.8174,
+       -0.68
+      ],
+      "within10_diff": 0.0
+     },
+     "left foot": {
+      "mean_cm_diff": -14.07,
+      "mean_cm_diff_ci": [
+       -19.9958,
+       -6.923
+      ],
+      "within10_diff": 0.0
+     },
+     "right thigh": {
+      "mean_cm_diff": -3.64,
+      "mean_cm_diff_ci": [
+       -8.4231,
+       0.9056
+      ],
+      "within10_diff": -0.125
+     },
+     "right shin": {
+      "mean_cm_diff": -5.78,
+      "mean_cm_diff_ci": [
+       -7.7044,
+       -3.3038
+      ],
+      "within10_diff": 0.0
+     },
+     "right foot": {
+      "mean_cm_diff": -8.05,
+      "mean_cm_diff_ci": [
+       -12.1696,
+       -4.5635
+      ],
+      "within10_diff": 0.0
+     },
+     "forehead": {
+      "mean_cm_diff": 4.62,
+      "mean_cm_diff_ci": [
+       1.0413,
+       9.2134
+      ],
+      "within10_diff": 0.0
+     },
+     "nose": {
+      "mean_cm_diff": -12.42,
+      "mean_cm_diff_ci": [
+       -15.3096,
+       -9.4313
+      ],
+      "within10_diff": 1.0
+     },
+     "mouth": {
+      "mean_cm_diff": -0.7,
+      "mean_cm_diff_ci": [
+       -4.5128,
+       3.6698
+      ],
+      "within10_diff": 0.125
+     },
+     "chin": {
+      "mean_cm_diff": -3.62,
+      "mean_cm_diff_ci": [
+       -6.9428,
+       -0.3898
+      ],
+      "within10_diff": 0.25
+     },
+     "left cheek": {
+      "mean_cm_diff": 0.93,
+      "mean_cm_diff_ci": [
+       -3.1865,
+       5.8104
+      ],
+      "within10_diff": 0.125
+     },
+     "left hip": {
+      "mean_cm_diff": -0.09,
+      "mean_cm_diff_ci": [
+       -4.0355,
+       3.742
+      ],
+      "within10_diff": 0.0
+     },
+     "left shoulder": {
+      "mean_cm_diff": -3.26,
+      "mean_cm_diff_ci": [
+       -7.3507,
+       0.777
+      ],
+      "within10_diff": 0.0
+     },
+     "left wrist": {
+      "mean_cm_diff": -1.88,
+      "mean_cm_diff_ci": [
+       -8.8677,
+       4.3655
+      ],
+      "within10_diff": 0.0
+     },
+     "left palm": {
+      "mean_cm_diff": -0.09,
+      "mean_cm_diff_ci": [
+       -5.9233,
+       6.0746
+      ],
+      "within10_diff": 0.25
+     },
+     "back of left hand": {
+      "mean_cm_diff": 4.56,
+      "mean_cm_diff_ci": [
+       -0.2675,
+       9.6917
+      ],
+      "within10_diff": 0.0
+     },
+     "left index finger": {
+      "mean_cm_diff": 1.0,
+      "mean_cm_diff_ci": [
+       -4.3497,
+       7.8541
+      ],
+      "within10_diff": 0.0
+     },
+     "left calf": {
+      "mean_cm_diff": -1.34,
+      "mean_cm_diff_ci": [
+       -8.2903,
+       4.9063
+      ],
+      "within10_diff": 0.0
+     },
+     "left ankle": {
+      "mean_cm_diff": -10.31,
+      "mean_cm_diff_ci": [
+       -15.9979,
+       -5.3679
+      ],
+      "within10_diff": 0.0
+     },
+     "left toes": {
+      "mean_cm_diff": 2.27,
+      "mean_cm_diff_ci": [
+       -2.4434,
+       7.0705
+      ],
+      "within10_diff": 0.0
+     },
+     "left heel": {
+      "mean_cm_diff": -8.06,
+      "mean_cm_diff_ci": [
+       -14.475,
+       -1.4499
+      ],
+      "within10_diff": 0.0
+     },
+     "right cheek": {
+      "mean_cm_diff": -1.55,
+      "mean_cm_diff_ci": [
+       -5.011,
+       2.5177
+      ],
+      "within10_diff": 0.125
+     },
+     "right hip": {
+      "mean_cm_diff": -1.26,
+      "mean_cm_diff_ci": [
+       -8.0203,
+       5.3173
+      ],
+      "within10_diff": -0.125
+     },
+     "right shoulder": {
+      "mean_cm_diff": 2.15,
+      "mean_cm_diff_ci": [
+       -2.9157,
+       7.0204
+      ],
+      "within10_diff": 0.0
+     },
+     "right wrist": {
+      "mean_cm_diff": -0.55,
+      "mean_cm_diff_ci": [
+       -7.6624,
+       7.8971
+      ],
+      "within10_diff": 0.125
+     },
+     "right palm": {
+      "mean_cm_diff": 0.18,
+      "mean_cm_diff_ci": [
+       -6.9661,
+       6.3342
+      ],
+      "within10_diff": -0.25
+     },
+     "back of right hand": {
+      "mean_cm_diff": -2.59,
+      "mean_cm_diff_ci": [
+       -7.4377,
+       2.2872
+      ],
+      "within10_diff": 0.25
+     },
+     "right index finger": {
+      "mean_cm_diff": 0.78,
+      "mean_cm_diff_ci": [
+       -6.1799,
+       8.1796
+      ],
+      "within10_diff": 0.125
+     },
+     "right calf": {
+      "mean_cm_diff": -2.37,
+      "mean_cm_diff_ci": [
+       -6.0756,
+       0.5513
+      ],
+      "within10_diff": 0.0
+     },
+     "right ankle": {
+      "mean_cm_diff": -4.72,
+      "mean_cm_diff_ci": [
+       -9.1632,
+       -0.5911
+      ],
+      "within10_diff": 0.0
+     },
+     "right toes": {
+      "mean_cm_diff": -2.51,
+      "mean_cm_diff_ci": [
+       -5.5287,
+       0.6358
+      ],
+      "within10_diff": 0.0
+     },
+     "right heel": {
+      "mean_cm_diff": -12.92,
+      "mean_cm_diff_ci": [
+       -15.2485,
+       -10.9552
+      ],
+      "within10_diff": 0.0
+     }
+    },
+    "same_episodes": true
+   }
+  },
+  "q8b_room - q8b_shuf": {
+   "held": {
+    "n": 320,
+    "mean_cm_diff": -5.66,
+    "mean_cm_diff_ci": [
+     -10.6157,
+     -0.6435
+    ],
+    "within5_diff": -0.0063,
+    "within5_diff_ci": [
+     -0.0281,
+     0.0094
+    ],
+    "within10_diff": 0.0844,
+    "within10_diff_ci": [
+     0.0063,
+     0.1906
+    ],
+    "parts_closer_than_null": 9,
+    "per_part": {
+     "back of head": {
+      "mean_cm_diff": -2.81,
+      "mean_cm_diff_ci": [
+       -4.487,
+       -1.2962
+      ],
+      "within10_diff": 0.0
+     },
+     "left ear": {
+      "mean_cm_diff": -0.43,
+      "mean_cm_diff_ci": [
+       -1.9282,
+       1.0326
+      ],
+      "within10_diff": 0.031
+     },
+     "left elbow": {
+      "mean_cm_diff": -11.31,
+      "mean_cm_diff_ci": [
+       -15.2319,
+       -7.2435
+      ],
+      "within10_diff": 0.031
+     },
+     "left thumb": {
+      "mean_cm_diff": -3.91,
+      "mean_cm_diff_ci": [
+       -6.4389,
+       -1.3737
+      ],
+      "within10_diff": 0.406
+     },
+     "left knee": {
+      "mean_cm_diff": -20.66,
+      "mean_cm_diff_ci": [
+       -25.0246,
+       -16.0532
+      ],
+      "within10_diff": 0.0
+     },
+     "right ear": {
+      "mean_cm_diff": -6.34,
+      "mean_cm_diff_ci": [
+       -7.8988,
+       -4.7872
+      ],
+      "within10_diff": 0.0
+     },
+     "right elbow": {
+      "mean_cm_diff": -10.38,
+      "mean_cm_diff_ci": [
+       -14.1477,
+       -7.032
+      ],
+      "within10_diff": 0.062
+     },
+     "right thumb": {
+      "mean_cm_diff": -5.81,
+      "mean_cm_diff_ci": [
+       -7.9614,
+       -3.6241
+      ],
+      "within10_diff": 0.312
+     },
+     "right knee": {
+      "mean_cm_diff": 10.69,
+      "mean_cm_diff_ci": [
+       7.5352,
+       13.9546
+      ],
+      "within10_diff": 0.0
+     },
+     "navel": {
+      "mean_cm_diff": -5.62,
+      "mean_cm_diff_ci": [
+       -7.9984,
+       -2.9164
+      ],
+      "within10_diff": 0.0
+     }
+    },
+    "same_episodes": true
+   },
+   "seen": {
+    "n": 344,
+    "mean_cm_diff": -9.57,
+    "mean_cm_diff_ci": [
+     -12.0726,
+     -7.3359
+    ],
+    "within5_diff": 0.0727,
+    "within5_diff_ci": [
+     0.0262,
+     0.1279
+    ],
+    "within10_diff": 0.3023,
+    "within10_diff_ci": [
+     0.2121,
+     0.4012
+    ],
+    "parts_closer_than_null": 42,
+    "per_part": {
+     "head": {
+      "mean_cm_diff": -6.19,
+      "mean_cm_diff_ci": [
+       -9.2012,
+       -3.0599
+      ],
+      "within10_diff": 0.625
+     },
+     "chest": {
+      "mean_cm_diff": 0.98,
+      "mean_cm_diff_ci": [
+       -1.8136,
+       4.0034
+      ],
+      "within10_diff": 0.0
+     },
+     "belly": {
+      "mean_cm_diff": -8.46,
+      "mean_cm_diff_ci": [
+       -10.0425,
+       -6.6675
+      ],
+      "within10_diff": 0.75
+     },
+     "waist": {
+      "mean_cm_diff": -10.62,
+      "mean_cm_diff_ci": [
+       -17.0888,
+       -4.6342
+      ],
+      "within10_diff": 0.25
+     },
+     "hips": {
+      "mean_cm_diff": -10.05,
+      "mean_cm_diff_ci": [
+       -15.7305,
+       -4.311
+      ],
+      "within10_diff": 0.25
+     },
+     "left upper arm": {
+      "mean_cm_diff": -11.68,
+      "mean_cm_diff_ci": [
+       -16.8708,
+       -7.6965
+      ],
+      "within10_diff": 0.375
+     },
+     "left forearm": {
+      "mean_cm_diff": -6.42,
+      "mean_cm_diff_ci": [
+       -9.6365,
+       -3.8067
+      ],
+      "within10_diff": 0.75
+     },
+     "left hand": {
+      "mean_cm_diff": -4.78,
+      "mean_cm_diff_ci": [
+       -9.0061,
+       -0.9767
+      ],
+      "within10_diff": 0.125
+     },
+     "right upper arm": {
+      "mean_cm_diff": -7.09,
+      "mean_cm_diff_ci": [
+       -10.5185,
+       -3.5655
+      ],
+      "within10_diff": 0.125
+     },
+     "right forearm": {
+      "mean_cm_diff": -10.61,
+      "mean_cm_diff_ci": [
+       -17.6919,
+       -4.5355
+      ],
+      "within10_diff": 0.375
+     },
+     "right hand": {
+      "mean_cm_diff": -4.42,
+      "mean_cm_diff_ci": [
+       -7.8743,
+       -0.6024
+      ],
+      "within10_diff": 0.625
+     },
+     "left thigh": {
+      "mean_cm_diff": -1.62,
+      "mean_cm_diff_ci": [
+       -8.4229,
+       5.4588
+      ],
+      "within10_diff": 0.0
+     },
+     "left shin": {
+      "mean_cm_diff": -20.09,
+      "mean_cm_diff_ci": [
+       -24.9579,
+       -14.2678
+      ],
+      "within10_diff": 0.25
+     },
+     "left foot": {
+      "mean_cm_diff": -29.54,
+      "mean_cm_diff_ci": [
+       -38.2614,
+       -20.4468
+      ],
+      "within10_diff": 0.375
+     },
+     "right thigh": {
+      "mean_cm_diff": -2.13,
+      "mean_cm_diff_ci": [
+       -9.9814,
+       5.3914
+      ],
+      "within10_diff": -0.125
+     },
+     "right shin": {
+      "mean_cm_diff": -16.26,
+      "mean_cm_diff_ci": [
+       -19.4624,
+       -13.186
+      ],
+      "within10_diff": 0.125
+     },
+     "right foot": {
+      "mean_cm_diff": -26.95,
+      "mean_cm_diff_ci": [
+       -33.9647,
+       -21.3145
+      ],
+      "within10_diff": 0.125
+     },
+     "forehead": {
+      "mean_cm_diff": -8.76,
+      "mean_cm_diff_ci": [
+       -11.0087,
+       -6.6093
+      ],
+      "within10_diff": 0.75
+     },
+     "nose": {
+      "mean_cm_diff": -12.53,
+      "mean_cm_diff_ci": [
+       -15.6723,
+       -9.7585
+      ],
+      "within10_diff": 1.0
+     },
+     "mouth": {
+      "mean_cm_diff": -2.3,
+      "mean_cm_diff_ci": [
+       -4.9453,
+       0.1367
+      ],
+      "within10_diff": 0.25
+     },
+     "chin": {
+      "mean_cm_diff": -5.19,
+      "mean_cm_diff_ci": [
+       -7.773,
+       -2.7239
+      ],
+      "within10_diff": 0.625
+     },
+     "left cheek": {
+      "mean_cm_diff": -1.35,
+      "mean_cm_diff_ci": [
+       -3.1812,
+       0.6174
+      ],
+      "within10_diff": 0.375
+     },
+     "left hip": {
+      "mean_cm_diff": -7.47,
+      "mean_cm_diff_ci": [
+       -10.6383,
+       -3.8256
+      ],
+      "within10_diff": 0.0
+     },
+     "left shoulder": {
+      "mean_cm_diff": -10.28,
+      "mean_cm_diff_ci": [
+       -13.819,
+       -6.9054
+      ],
+      "within10_diff": 0.0
+     },
+     "left wrist": {
+      "mean_cm_diff": -6.85,
+      "mean_cm_diff_ci": [
+       -12.4703,
+       -1.5483
+      ],
+      "within10_diff": 0.0
+     },
+     "left palm": {
+      "mean_cm_diff": -4.42,
+      "mean_cm_diff_ci": [
+       -7.6672,
+       -1.0287
+      ],
+      "within10_diff": 0.625
+     },
+     "back of left hand": {
+      "mean_cm_diff": -1.95,
+      "mean_cm_diff_ci": [
+       -4.0758,
+       0.4781
+      ],
+      "within10_diff": 0.25
+     },
+     "left index finger": {
+      "mean_cm_diff": -6.27,
+      "mean_cm_diff_ci": [
+       -9.9511,
+       -2.8983
+      ],
+      "within10_diff": 0.625
+     },
+     "left calf": {
+      "mean_cm_diff": -5.91,
+      "mean_cm_diff_ci": [
+       -10.6859,
+       -1.8038
+      ],
+      "within10_diff": 0.0
+     },
+     "left ankle": {
+      "mean_cm_diff": -22.21,
+      "mean_cm_diff_ci": [
+       -31.9291,
+       -13.7981
+      ],
+      "within10_diff": 0.25
+     },
+     "left toes": {
+      "mean_cm_diff": -8.43,
+      "mean_cm_diff_ci": [
+       -12.3158,
+       -4.1523
+      ],
+      "within10_diff": 0.0
+     },
+     "left heel": {
+      "mean_cm_diff": -20.91,
+      "mean_cm_diff_ci": [
+       -26.0883,
+       -15.9306
+      ],
+      "within10_diff": 0.0
+     },
+     "right cheek": {
+      "mean_cm_diff": -6.1,
+      "mean_cm_diff_ci": [
+       -9.8948,
+       -2.635
+      ],
+      "within10_diff": 0.625
+     },
+     "right hip": {
+      "mean_cm_diff": -6.17,
+      "mean_cm_diff_ci": [
+       -11.9325,
+       -0.1171
+      ],
+      "within10_diff": 0.0
+     },
+     "right shoulder": {
+      "mean_cm_diff": -4.75,
+      "mean_cm_diff_ci": [
+       -7.6525,
+       -1.9243
+      ],
+      "within10_diff": 0.0
+     },
+     "right wrist": {
+      "mean_cm_diff": -6.99,
+      "mean_cm_diff_ci": [
+       -11.3136,
+       -1.837
+      ],
+      "within10_diff": 0.625
+     },
+     "right palm": {
+      "mean_cm_diff": -5.14,
+      "mean_cm_diff_ci": [
+       -10.8339,
+       -0.0869
+      ],
+      "within10_diff": 0.25
+     },
+     "back of right hand": {
+      "mean_cm_diff": -4.33,
+      "mean_cm_diff_ci": [
+       -7.6889,
+       -1.8511
+      ],
+      "within10_diff": 0.5
+     },
+     "right index finger": {
+      "mean_cm_diff": -5.39,
+      "mean_cm_diff_ci": [
+       -9.9017,
+       -0.6274
+      ],
+      "within10_diff": 0.5
+     },
+     "right calf": {
+      "mean_cm_diff": -4.39,
+      "mean_cm_diff_ci": [
+       -8.8613,
+       -0.6061
+      ],
+      "within10_diff": 0.125
+     },
+     "right ankle": {
+      "mean_cm_diff": -15.61,
+      "mean_cm_diff_ci": [
+       -20.9805,
+       -10.0905
+      ],
+      "within10_diff": 0.25
+     },
+     "right toes": {
+      "mean_cm_diff": -26.66,
+      "mean_cm_diff_ci": [
+       -32.8844,
+       -20.7265
+      ],
+      "within10_diff": 0.0
+     },
+     "right heel": {
+      "mean_cm_diff": -25.13,
+      "mean_cm_diff_ci": [
+       -26.8588,
+       -23.3541
+      ],
+      "within10_diff": 0.375
+     }
+    },
+    "same_episodes": true
+   }
+  },
+  "q8b_s1 - q8b_shuf_s1": {
+   "held": {
+    "n": 320,
+    "mean_cm_diff": -5.02,
+    "mean_cm_diff_ci": [
+     -8.4975,
+     -0.7568
+    ],
+    "within5_diff": 0.0375,
+    "within5_diff_ci": [
+     0.0,
+     0.0875
+    ],
+    "within10_diff": 0.1437,
+    "within10_diff_ci": [
+     0.0312,
+     0.2844
+    ],
+    "parts_closer_than_null": 8,
+    "per_part": {
+     "back of head": {
+      "mean_cm_diff": -6.48,
+      "mean_cm_diff_ci": [
+       -7.8019,
+       -5.2033
+      ],
+      "within10_diff": 0.0
+     },
+     "left ear": {
+      "mean_cm_diff": -9.7,
+      "mean_cm_diff_ci": [
+       -12.6597,
+       -6.7747
+      ],
+      "within10_diff": 0.281
+     },
+     "left elbow": {
+      "mean_cm_diff": -9.62,
+      "mean_cm_diff_ci": [
+       -12.2899,
+       -6.9882
+      ],
+      "within10_diff": 0.0
+     },
+     "left thumb": {
+      "mean_cm_diff": -5.04,
+      "mean_cm_diff_ci": [
+       -6.6724,
+       -3.4408
+      ],
+      "within10_diff": 0.594
+     },
+     "left knee": {
+      "mean_cm_diff": 9.18,
+      "mean_cm_diff_ci": [
+       4.8707,
+       13.7253
+      ],
+      "within10_diff": 0.0
+     },
+     "right ear": {
+      "mean_cm_diff": -14.46,
+      "mean_cm_diff_ci": [
+       -16.5116,
+       -12.2652
+      ],
+      "within10_diff": 0.031
+     },
+     "right elbow": {
+      "mean_cm_diff": 0.16,
+      "mean_cm_diff_ci": [
+       -2.3085,
+       2.5896
+      ],
+      "within10_diff": 0.0
+     },
+     "right thumb": {
+      "mean_cm_diff": -4.22,
+      "mean_cm_diff_ci": [
+       -5.5728,
+       -2.7609
+      ],
+      "within10_diff": 0.406
+     },
+     "right knee": {
+      "mean_cm_diff": -7.04,
+      "mean_cm_diff_ci": [
+       -9.8014,
+       -4.0647
+      ],
+      "within10_diff": 0.0
+     },
+     "navel": {
+      "mean_cm_diff": -3.0,
+      "mean_cm_diff_ci": [
+       -5.5949,
+       -0.6827
+      ],
+      "within10_diff": 0.125
+     }
+    },
+    "same_episodes": true
+   },
+   "seen": {
+    "n": 344,
+    "mean_cm_diff": -11.72,
+    "mean_cm_diff_ci": [
+     -14.4011,
+     -9.202
+    ],
+    "within5_diff": 0.2035,
+    "within5_diff_ci": [
+     0.1221,
+     0.2936
+    ],
+    "within10_diff": 0.4564,
+    "within10_diff_ci": [
+     0.3517,
+     0.561
+    ],
+    "parts_closer_than_null": 41,
+    "per_part": {
+     "head": {
+      "mean_cm_diff": -7.32,
+      "mean_cm_diff_ci": [
+       -11.4775,
+       -3.3706
+      ],
+      "within10_diff": 0.625
+     },
+     "chest": {
+      "mean_cm_diff": -5.51,
+      "mean_cm_diff_ci": [
+       -6.9792,
+       -4.1012
+      ],
+      "within10_diff": 0.625
+     },
+     "belly": {
+      "mean_cm_diff": -6.26,
+      "mean_cm_diff_ci": [
+       -9.0512,
+       -3.104
+      ],
+      "within10_diff": 0.375
+     },
+     "waist": {
+      "mean_cm_diff": -13.14,
+      "mean_cm_diff_ci": [
+       -16.056,
+       -10.0637
+      ],
+      "within10_diff": 0.375
+     },
+     "hips": {
+      "mean_cm_diff": -18.08,
+      "mean_cm_diff_ci": [
+       -22.3041,
+       -14.0179
+      ],
+      "within10_diff": 0.875
+     },
+     "left upper arm": {
+      "mean_cm_diff": -9.6,
+      "mean_cm_diff_ci": [
+       -14.5158,
+       -4.4001
+      ],
+      "within10_diff": 0.375
+     },
+     "left forearm": {
+      "mean_cm_diff": -12.71,
+      "mean_cm_diff_ci": [
+       -19.8953,
+       -5.6436
+      ],
+      "within10_diff": 0.625
+     },
+     "left hand": {
+      "mean_cm_diff": -8.23,
+      "mean_cm_diff_ci": [
+       -11.4907,
+       -4.0932
+      ],
+      "within10_diff": 0.875
+     },
+     "right upper arm": {
+      "mean_cm_diff": -3.42,
+      "mean_cm_diff_ci": [
+       -9.3868,
+       2.9798
+      ],
+      "within10_diff": -0.25
+     },
+     "right forearm": {
+      "mean_cm_diff": 2.31,
+      "mean_cm_diff_ci": [
+       -2.7229,
+       7.0577
+      ],
+      "within10_diff": -0.25
+     },
+     "right hand": {
+      "mean_cm_diff": -10.29,
+      "mean_cm_diff_ci": [
+       -13.056,
+       -7.6077
+      ],
+      "within10_diff": 1.0
+     },
+     "left thigh": {
+      "mean_cm_diff": -6.74,
+      "mean_cm_diff_ci": [
+       -12.5428,
+       0.1743
+      ],
+      "within10_diff": 0.375
+     },
+     "left shin": {
+      "mean_cm_diff": -11.99,
+      "mean_cm_diff_ci": [
+       -18.9413,
+       -6.5888
+      ],
+      "within10_diff": 0.375
+     },
+     "left foot": {
+      "mean_cm_diff": -18.42,
+      "mean_cm_diff_ci": [
+       -24.8078,
+       -12.8797
+      ],
+      "within10_diff": 0.625
+     },
+     "right thigh": {
+      "mean_cm_diff": -13.0,
+      "mean_cm_diff_ci": [
+       -18.3969,
+       -7.8245
+      ],
+      "within10_diff": 0.125
+     },
+     "right shin": {
+      "mean_cm_diff": -10.4,
+      "mean_cm_diff_ci": [
+       -15.1576,
+       -5.6006
+      ],
+      "within10_diff": 0.0
+     },
+     "right foot": {
+      "mean_cm_diff": -26.86,
+      "mean_cm_diff_ci": [
+       -31.2166,
+       -22.2305
+      ],
+      "within10_diff": 0.625
+     },
+     "forehead": {
+      "mean_cm_diff": -15.64,
+      "mean_cm_diff_ci": [
+       -21.1951,
+       -9.9705
+      ],
+      "within10_diff": 0.875
+     },
+     "nose": {
+      "mean_cm_diff": -13.29,
+      "mean_cm_diff_ci": [
+       -16.0405,
+       -10.0021
+      ],
+      "within10_diff": 1.0
+     },
+     "mouth": {
+      "mean_cm_diff": -8.1,
+      "mean_cm_diff_ci": [
+       -13.479,
+       -2.7499
+      ],
+      "within10_diff": 0.625
+     },
+     "chin": {
+      "mean_cm_diff": -9.65,
+      "mean_cm_diff_ci": [
+       -12.9715,
+       -6.4732
+      ],
+      "within10_diff": 0.625
+     },
+     "left cheek": {
+      "mean_cm_diff": -12.91,
+      "mean_cm_diff_ci": [
+       -16.7317,
+       -8.6623
+      ],
+      "within10_diff": 0.75
+     },
+     "left hip": {
+      "mean_cm_diff": 0.92,
+      "mean_cm_diff_ci": [
+       -5.5834,
+       8.5223
+      ],
+      "within10_diff": 0.0
+     },
+     "left shoulder": {
+      "mean_cm_diff": -8.71,
+      "mean_cm_diff_ci": [
+       -18.0967,
+       1.5377
+      ],
+      "within10_diff": 0.0
+     },
+     "left wrist": {
+      "mean_cm_diff": -11.03,
+      "mean_cm_diff_ci": [
+       -15.8725,
+       -6.1401
+      ],
+      "within10_diff": 0.75
+     },
+     "left palm": {
+      "mean_cm_diff": -9.11,
+      "mean_cm_diff_ci": [
+       -12.1821,
+       -6.3512
+      ],
+      "within10_diff": 1.0
+     },
+     "back of left hand": {
+      "mean_cm_diff": -4.28,
+      "mean_cm_diff_ci": [
+       -7.28,
+       -1.0086
+      ],
+      "within10_diff": 0.625
+     },
+     "left index finger": {
+      "mean_cm_diff": -8.57,
+      "mean_cm_diff_ci": [
+       -11.778,
+       -5.2048
+      ],
+      "within10_diff": 0.625
+     },
+     "left calf": {
+      "mean_cm_diff": -9.04,
+      "mean_cm_diff_ci": [
+       -13.1318,
+       -4.8128
+      ],
+      "within10_diff": 0.25
+     },
+     "left ankle": {
+      "mean_cm_diff": -25.44,
+      "mean_cm_diff_ci": [
+       -33.2993,
+       -16.7262
+      ],
+      "within10_diff": 0.5
+     },
+     "left toes": {
+      "mean_cm_diff": -16.84,
+      "mean_cm_diff_ci": [
+       -21.9736,
+       -12.2386
+      ],
+      "within10_diff": 0.375
+     },
+     "left heel": {
+      "mean_cm_diff": -26.37,
+      "mean_cm_diff_ci": [
+       -29.9724,
+       -23.0133
+      ],
+      "within10_diff": 0.5
+     },
+     "right cheek": {
+      "mean_cm_diff": -11.21,
+      "mean_cm_diff_ci": [
+       -15.7705,
+       -6.9137
+      ],
+      "within10_diff": 0.875
+     },
+     "right hip": {
+      "mean_cm_diff": -14.93,
+      "mean_cm_diff_ci": [
+       -22.8885,
+       -7.3857
+      ],
+      "within10_diff": 0.5
+     },
+     "right shoulder": {
+      "mean_cm_diff": -4.58,
+      "mean_cm_diff_ci": [
+       -6.6876,
+       -2.389
+      ],
+      "within10_diff": 0.0
+     },
+     "right wrist": {
+      "mean_cm_diff": -0.76,
+      "mean_cm_diff_ci": [
+       -3.9111,
+       3.1249
+      ],
+      "within10_diff": 0.125
+     },
+     "right palm": {
+      "mean_cm_diff": -4.83,
+      "mean_cm_diff_ci": [
+       -7.6007,
+       -1.5917
+      ],
+      "within10_diff": 0.5
+     },
+     "back of right hand": {
+      "mean_cm_diff": -3.95,
+      "mean_cm_diff_ci": [
+       -7.2509,
+       -0.5064
+      ],
+      "within10_diff": 0.375
+     },
+     "right index finger": {
+      "mean_cm_diff": -7.49,
+      "mean_cm_diff_ci": [
+       -12.8688,
+       -2.3623
+      ],
+      "within10_diff": 0.5
+     },
+     "right calf": {
+      "mean_cm_diff": -4.2,
+      "mean_cm_diff_ci": [
+       -6.8599,
+       -1.5448
+      ],
+      "within10_diff": 0.125
+     },
+     "right ankle": {
+      "mean_cm_diff": -24.55,
+      "mean_cm_diff_ci": [
+       -29.5877,
+       -19.5869
+      ],
+      "within10_diff": 0.25
+     },
+     "right toes": {
+      "mean_cm_diff": -32.07,
+      "mean_cm_diff_ci": [
+       -35.7976,
+       -28.6026
+      ],
+      "within10_diff": 0.125
+     },
+     "right heel": {
+      "mean_cm_diff": -37.65,
+      "mean_cm_diff_ci": [
+       -45.5609,
+       -29.8164
+      ],
+      "within10_diff": 0.375
+     }
+    },
+    "same_episodes": true
+   }
+  },
+  "q8b - q8b_shuf, seeds pooled (2)": {
+   "held": {
+    "n": 640,
+    "mean_cm_diff": -5.82,
+    "mean_cm_diff_ci": [
+     -7.5447,
+     -4.2754
+    ],
+    "within5_diff": 0.0266,
+    "within5_diff_ci": [
+     0.0,
+     0.0594
+    ],
+    "within10_diff": 0.1094,
+    "within10_diff_ci": [
+     0.0422,
+     0.1844
+    ],
+    "parts_closer_than_null": 10
+   },
+   "seen": {
+    "n": 688,
+    "mean_cm_diff": -9.88,
+    "mean_cm_diff_ci": [
+     -12.1171,
+     -7.763
+    ],
+    "within5_diff": 0.1468,
+    "within5_diff_ci": [
+     0.0916,
+     0.2093
+    ],
+    "within10_diff": 0.3474,
+    "within10_diff_ci": [
+     0.2645,
+     0.4245
+    ],
+    "parts_closer_than_null": 43
+   }
+  }
+ },
+ "missing": []
+}

@@ -1,0 +1,420 @@
+{
+ "check_gram_corr": 0.9999884751808131,
+ "n_setups": 20,
+ "n_most_prefixes": 5,
+ "kernel_sd_px": 20,
+ "peak_region": {
+  "neutral": {
+   "anger": "face",
+   "fear": "arms",
+   "disgust": "hands",
+   "happiness": "face",
+   "sadness": "neck",
+   "surprise": "face",
+   "anxiety": "hands",
+   "love": "hands",
+   "depression": "arms",
+   "contempt": "face",
+   "pride": "head",
+   "shame": "face",
+   "envy": "hands"
+  },
+  "mean": {
+   "anger": "head",
+   "fear": "chest",
+   "disgust": "feet",
+   "happiness": "feet",
+   "sadness": "chest",
+   "surprise": "head",
+   "neutral": "belly",
+   "anxiety": "chest",
+   "love": "hands",
+   "depression": "legs",
+   "contempt": "legs",
+   "pride": "head",
+   "shame": "chest",
+   "envy": "hands"
+  },
+  "no_baseline": {
+   "anger": "head",
+   "fear": "chest",
+   "disgust": "head",
+   "happiness": "chest",
+   "sadness": "chest",
+   "surprise": "head",
+   "neutral": "chest",
+   "anxiety": "chest",
+   "love": "chest",
+   "depression": "chest",
+   "contempt": "head",
+   "pride": "head",
+   "shame": "chest",
+   "envy": "chest"
+  },
+  "before_nearest_part_decode": {
+   "anger": "neck",
+   "fear": "chest",
+   "disgust": "belly",
+   "happiness": "chest",
+   "sadness": "chest",
+   "surprise": "neck",
+   "neutral": "chest",
+   "anxiety": "chest",
+   "love": "chest",
+   "depression": "chest",
+   "contempt": "chest",
+   "pride": "neck",
+   "shame": "chest",
+   "envy": "chest"
+  }
+ },
+ "chest_share": {
+  "neutral": 0.0,
+  "mean": 0.2857142857142857,
+  "no_baseline": 0.6428571428571429,
+  "before_nearest_part_decode": 0.7142857142857143
+ },
+ "split_half_setups": {
+  "neutral_pix": {
+   "raw": 0.988663985807019,
+   "specific": 0.9854763405153648,
+   "raw_ci": [
+    0.9836782468825341,
+    0.9933001676981269
+   ],
+   "specific_ci": [
+    0.9805968728530488,
+    0.9902889121376145
+   ],
+   "raw_sb": 0.9942996834689594,
+   "specific_sb": 0.9926850503386682
+  },
+  "neutral_reg": {
+   "raw": 0.9856492526135512,
+   "specific": 0.9863720330343984,
+   "raw_ci": [
+    0.9806685965407194,
+    0.9914674313783812
+   ],
+   "specific_ci": [
+    0.9822763902431599,
+    0.9907134782031503
+   ],
+   "raw_sb": 0.992772768217972,
+   "specific_sb": 0.9931392675999453
+  },
+  "mean_pix": {
+   "raw": 0.9847012967706971,
+   "specific": 0.9847012967706971,
+   "raw_ci": [
+    0.9797355604839357,
+    0.9896941215235465
+   ],
+   "specific_ci": [
+    0.9797355604839357,
+    0.9896941215235465
+   ],
+   "raw_sb": 0.9922916847718115,
+   "specific_sb": 0.9922916847718115
+  },
+  "mean_reg": {
+   "raw": 0.9856751269673978,
+   "specific": 0.9856751269673978,
+   "raw_ci": [
+    0.9812680820342541,
+    0.9899982238237476
+   ],
+   "specific_ci": [
+    0.9812680820342541,
+    0.9899982238237476
+   ],
+   "raw_sb": 0.9927858928995703,
+   "specific_sb": 0.9927858928995703
+  }
+ },
+ "across_prefixes": {
+  "prefixes": [
+   "I feel it in my",
+   "I notice it most in my",
+   "The feeling is strongest in my",
+   "It shows up in my",
+   "Mostly, I sense it in my"
+  ],
+  "neutral_raw": 0.9375046719640883,
+  "neutral_specific": 0.9733859618263956,
+  "mean_raw": 0.9704855922279455,
+  "mean_specific": 0.9704855922279453,
+  "n_pairs": 10,
+  "pairs_specific_neutral": [
+   0.9881155269055847,
+   0.9627902919738442,
+   0.9716136150202064,
+   0.9920814186505404,
+   0.9463446603087853,
+   0.9719392008379759,
+   0.9891318190494265,
+   0.9776295405292023,
+   0.9604733813454823,
+   0.9737401636429088
+  ]
+ },
+ "stronger_minus_weaker_vs_most": {
+  "raw": 0.24853633988378152,
+  "specific": 0.4372522222462238
+ },
+ "stronger_prefix_vs_most": {
+  "raw": 0.7483102162165065,
+  "specific": 0.8556233835104583
+ },
+ "across_layers": {
+  "16": {
+   "raw_vs_L30": 0.2728303232261355,
+   "specific_vs_L30": 0.27505358867272156,
+   "split_half_specific": 0.9694231175621296
+  },
+  "18": {
+   "raw_vs_L30": 0.3608834606707913,
+   "specific_vs_L30": 0.1682504182607323,
+   "split_half_specific": 0.9724747857079643
+  },
+  "20": {
+   "raw_vs_L30": 0.40563134398609046,
+   "specific_vs_L30": 0.1966573767983252,
+   "split_half_specific": 0.960138560641647
+  },
+  "22": {
+   "raw_vs_L30": 0.5400892959396605,
+   "specific_vs_L30": 0.26344131980036445,
+   "split_half_specific": 0.9636593777221312
+  },
+  "24": {
+   "raw_vs_L30": 0.7812218171233825,
+   "specific_vs_L30": 0.7089019852590538,
+   "split_half_specific": 0.9850763571983755
+  },
+  "26": {
+   "raw_vs_L30": 0.43919108349039243,
+   "specific_vs_L30": 0.7608364182389331,
+   "split_half_specific": 0.9913519591912199
+  },
+  "28": {
+   "raw_vs_L30": 0.8993961951201163,
+   "specific_vs_L30": 0.7650937803551863,
+   "split_half_specific": 0.9877805366692374
+  },
+  "29": {
+   "raw_vs_L30": 0.9276444357213813,
+   "specific_vs_L30": 0.8801716252709564,
+   "split_half_specific": 0.9802017865273076
+  },
+  "30": {
+   "raw_vs_L30": 1.0,
+   "specific_vs_L30": 1.0,
+   "split_half_specific": 0.9843580514824964
+  },
+  "31": {
+   "raw_vs_L30": 0.8564559028345757,
+   "specific_vs_L30": 0.8814398454261633,
+   "split_half_specific": 0.9758173677515113
+  },
+  "32": {
+   "raw_vs_L30": 0.8566420855318383,
+   "specific_vs_L30": 0.8525660094595338,
+   "split_half_specific": 0.9705871032839083
+  },
+  "34": {
+   "raw_vs_L30": 0.9177635033536654,
+   "specific_vs_L30": 0.8217296383426581,
+   "split_half_specific": 0.9656729371274971
+  },
+  "36": {
+   "raw_vs_L30": 0.8487344063109857,
+   "specific_vs_L30": 0.6153817282590744,
+   "split_half_specific": 0.9734854085359058
+  }
+ },
+ "words_split_half_reg": {
+  "raw": 0.9773629779681103,
+  "specific": 0.9599951152277185,
+  "raw_ci": [
+   0.967708198351359,
+   0.9853354226377694
+  ],
+  "specific_ci": [
+   0.9467582896899419,
+   0.9724101689370815
+  ],
+  "specific_sb": 0.9795892936357479
+ },
+ "human_split_half_reg": {
+  "raw": 0.9368089363565093,
+  "specific": 0.8966228928253311,
+  "n_subjects": 700
+ },
+ "similarity_structure": {
+  "valence_arousal_dominance": {
+   "spearman": 0.09039655996177737,
+   "mantel_p": 0.16098390160983903
+  },
+  "valence": {
+   "spearman": 0.10901504232741183,
+   "mantel_p": 0.11698830116988301
+  },
+  "arousal": {
+   "spearman": 0.06927168772478655,
+   "mantel_p": 0.18708129187081293
+  },
+  "human_maps": {
+   "spearman": 0.2311196050326485,
+   "mantel_p": 0.040695930406959305
+  },
+  "words_maps": {
+   "spearman": 0.07883420926899187,
+   "mantel_p": 0.21687831216878312
+  },
+  "qwen_word_embedding": {
+   "spearman": 0.23322185061315495,
+   "mantel_p": 0.003999600039996
+  }
+ },
+ "similarity_structure_words_maps": {
+  "valence_arousal_dominance": {
+   "spearman": 0.3501512979773849,
+   "mantel_p": 0.0037996200379962005
+  },
+  "valence": {
+   "spearman": 0.2926524339353332,
+   "mantel_p": 0.012698730126987301
+  },
+  "arousal": {
+   "spearman": 0.10820366626099548,
+   "mantel_p": 0.0958904109589041
+  },
+  "human_maps": {
+   "spearman": 0.18784838350055744,
+   "mantel_p": 0.06629337066293371
+  },
+  "qwen_word_embedding": {
+   "spearman": 0.09466475553432077,
+   "mantel_p": 0.13788621137886212
+  }
+ },
+ "similarity_structure_human_maps": {
+  "valence_arousal_dominance": {
+   "spearman": 0.16551998725911773,
+   "mantel_p": 0.0560943905609439
+  },
+  "valence": {
+   "spearman": 0.07659720176386955,
+   "mantel_p": 0.16598340165983402
+  },
+  "arousal": {
+   "spearman": 0.08112089698268775,
+   "mantel_p": 0.16348365163483652
+  },
+  "words_maps": {
+   "spearman": 0.18784838350055744,
+   "mantel_p": 0.068993100689931
+  },
+  "qwen_word_embedding": {
+   "spearman": 0.17974199713330147,
+   "mantel_p": 0.0221977802219778
+  }
+ },
+ "vs_human": {
+  "inside_pixel_neutral": {
+   "raw": 0.19182111606093927,
+   "specific": 0.2422314565226284,
+   "perm_p": 0.0117988201179882,
+   "null_mean": 0.0009879255690518468,
+   "null_95": 0.18028677649973873,
+   "per_emotion_specific": {
+    "anger": 0.5993633584002489,
+    "fear": 0.3283018168340626,
+    "disgust": 0.5518551048890776,
+    "happiness": 0.15814766803947594,
+    "sadness": -0.3659650954840548,
+    "surprise": 0.3062220313463716,
+    "anxiety": 0.5694970919117043,
+    "love": 0.17901089494622946,
+    "depression": 0.3217293803904042,
+    "contempt": 0.5022122725810012,
+    "pride": 0.34777108537928836,
+    "shame": -0.3236279115180725,
+    "envy": -0.025508762921567438
+   }
+  },
+  "inside_region_neutral": {
+   "raw": 0.40015713623419374,
+   "specific": 0.2980209260722303,
+   "perm_p": 0.0091990800919908,
+   "null_mean": 0.0007012938235304213,
+   "null_95": 0.2043368088774343,
+   "per_emotion_specific": {
+    "anger": 0.7518919216807359,
+    "fear": 0.37926771770005996,
+    "disgust": 0.3669353342994113,
+    "happiness": 0.3377270597599663,
+    "sadness": -0.06410293215186703,
+    "surprise": 0.5857304795502055,
+    "anxiety": 0.5233483763800995,
+    "love": 0.09248427941281402,
+    "depression": 0.5445062612833017,
+    "contempt": 0.28321946492440664,
+    "pride": 0.5138096147308379,
+    "shame": -0.16213138703429586,
+    "envy": -0.2784141515966824
+   }
+  },
+  "inside_pixel_mean": {
+   "raw": 0.15117481107718853,
+   "specific": 0.2280938683710477,
+   "perm_p": 0.015198480151984802,
+   "null_mean": 5.670896924406392e-05,
+   "null_95": 0.17356962622292477,
+   "per_emotion_specific": {
+    "anger": 0.6408398751894645,
+    "fear": 0.3436299423949684,
+    "disgust": 0.5080535136324374,
+    "happiness": 0.23020623037398688,
+    "sadness": -0.38432333001505337,
+    "surprise": 0.2779907073810066,
+    "neutral": 0.17322155248216442,
+    "anxiety": 0.5544106906739862,
+    "love": 0.13369417996700184,
+    "depression": 0.3079733146724089,
+    "contempt": 0.5049508737751887,
+    "pride": 0.34263377643560833,
+    "shame": -0.26796383324490713,
+    "envy": -0.1720033365235942
+   }
+  },
+  "words_region": {
+   "raw": 0.4749880258190022,
+   "specific": 0.3097440565856662,
+   "perm_p": 0.0015998400159984002,
+   "null_mean": 0.0021006940494314743,
+   "null_95": 0.18027391418548425,
+   "per_emotion_specific": {
+    "anger": 0.15312994652762382,
+    "fear": 0.39255878056683996,
+    "disgust": 0.7482025859924567,
+    "happiness": 0.306622102089725,
+    "sadness": -0.08469794755079837,
+    "surprise": -0.40663732622558585,
+    "neutral": -0.15168287053490917,
+    "anxiety": 0.6498039241307706,
+    "love": 0.7672579935326472,
+    "depression": -0.06654657257645452,
+    "contempt": 0.7386931577948059,
+    "pride": 0.8355062464235471,
+    "shame": 0.31710133443910865,
+    "envy": 0.1371054375895501
+   }
+  }
+ },
+ "inside_vs_words_region": {
+  "raw": -0.01306421187684946,
+  "specific": -0.06325316353677621
+ }
+}

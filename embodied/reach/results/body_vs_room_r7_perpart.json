@@ -1,0 +1,432 @@
+{
+ "source": "r7ana.py rerun; body - room asserted equal to body_vs_room_r7.json per_part (tol 1e-4)",
+ "units": "mean log meters",
+ "ridge": {
+  "head": {
+   "body": -1.4829,
+   "room": -1.70641
+  },
+  "chest": {
+   "body": -0.98824,
+   "room": -0.81051
+  },
+  "belly": {
+   "body": -1.46318,
+   "room": -0.99804
+  },
+  "waist": {
+   "body": -1.58554,
+   "room": -1.12263
+  },
+  "hips": {
+   "body": -1.84978,
+   "room": -1.55656
+  },
+  "left upper arm": {
+   "body": -1.9056,
+   "room": -1.12867
+  },
+  "left forearm": {
+   "body": -1.72607,
+   "room": -1.13231
+  },
+  "left hand": {
+   "body": -1.91735,
+   "room": -1.36876
+  },
+  "right upper arm": {
+   "body": -1.82553,
+   "room": -1.47573
+  },
+  "right forearm": {
+   "body": -2.0743,
+   "room": -1.34623
+  },
+  "right hand": {
+   "body": -1.81691,
+   "room": -0.84099
+  },
+  "left thigh": {
+   "body": -1.93575,
+   "room": -1.96422
+  },
+  "left shin": {
+   "body": -1.2725,
+   "room": -1.76493
+  },
+  "left foot": {
+   "body": -1.45049,
+   "room": -1.33554
+  },
+  "right thigh": {
+   "body": -1.86025,
+   "room": -1.56959
+  },
+  "right shin": {
+   "body": -1.21069,
+   "room": -1.37706
+  },
+  "right foot": {
+   "body": -1.32006,
+   "room": -0.7969
+  },
+  "forehead": {
+   "body": -2.42586,
+   "room": -2.13211
+  },
+  "nose": {
+   "body": -1.79918,
+   "room": -1.49484
+  },
+  "mouth": {
+   "body": -1.96414,
+   "room": -1.76887
+  },
+  "chin": {
+   "body": -2.17189,
+   "room": -1.72637
+  },
+  "back of head": {
+   "body": -2.02783,
+   "room": -1.21663
+  },
+  "left ear": {
+   "body": -1.49597,
+   "room": -1.21757
+  },
+  "left cheek": {
+   "body": -2.0802,
+   "room": -1.67146
+  },
+  "left hip": {
+   "body": -1.97078,
+   "room": -1.23228
+  },
+  "left shoulder": {
+   "body": -1.55048,
+   "room": -0.58821
+  },
+  "left elbow": {
+   "body": -1.56258,
+   "room": -1.12226
+  },
+  "left wrist": {
+   "body": -2.13011,
+   "room": -1.11527
+  },
+  "left palm": {
+   "body": -1.93234,
+   "room": -1.31936
+  },
+  "back of left hand": {
+   "body": -1.58685,
+   "room": -1.15264
+  },
+  "left thumb": {
+   "body": -1.78515,
+   "room": -1.20683
+  },
+  "left index finger": {
+   "body": -1.64654,
+   "room": -0.73956
+  },
+  "left knee": {
+   "body": -1.61147,
+   "room": -1.71527
+  },
+  "left calf": {
+   "body": -1.61991,
+   "room": -1.90105
+  },
+  "left ankle": {
+   "body": -1.64644,
+   "room": -1.08924
+  },
+  "left toes": {
+   "body": -1.30767,
+   "room": -0.90947
+  },
+  "left heel": {
+   "body": -1.3293,
+   "room": -1.51783
+  },
+  "right ear": {
+   "body": -1.57924,
+   "room": -1.51981
+  },
+  "right cheek": {
+   "body": -1.54503,
+   "room": -2.26228
+  },
+  "right hip": {
+   "body": -1.99984,
+   "room": -1.88907
+  },
+  "right shoulder": {
+   "body": -1.61382,
+   "room": -0.93513
+  },
+  "right elbow": {
+   "body": -1.64966,
+   "room": -1.67639
+  },
+  "right wrist": {
+   "body": -1.52113,
+   "room": -1.0895
+  },
+  "right palm": {
+   "body": -1.64788,
+   "room": -1.28777
+  },
+  "back of right hand": {
+   "body": -1.79445,
+   "room": -0.87857
+  },
+  "right thumb": {
+   "body": -1.59366,
+   "room": -1.24141
+  },
+  "right index finger": {
+   "body": -1.65573,
+   "room": -0.60089
+  },
+  "right knee": {
+   "body": -1.59389,
+   "room": -1.36021
+  },
+  "right calf": {
+   "body": -1.58545,
+   "room": -2.21469
+  },
+  "right ankle": {
+   "body": -1.67679,
+   "room": -0.84346
+  },
+  "right toes": {
+   "body": -1.38508,
+   "room": -0.65608
+  },
+  "right heel": {
+   "body": -1.41337,
+   "room": -1.51013
+  },
+  "navel": {
+   "body": -2.43712,
+   "room": -2.09401
+  }
+ },
+ "controller": {
+  "head": {
+   "body": -2.42928,
+   "room": -2.60625
+  },
+  "chest": {
+   "body": -2.44655,
+   "room": -2.2328
+  },
+  "belly": {
+   "body": -2.05572,
+   "room": -2.02043
+  },
+  "waist": {
+   "body": -2.03725,
+   "room": -1.82598
+  },
+  "hips": {
+   "body": -1.96556,
+   "room": -1.90707
+  },
+  "left upper arm": {
+   "body": -2.41435,
+   "room": -1.99127
+  },
+  "left forearm": {
+   "body": -2.43741,
+   "room": -2.33528
+  },
+  "left hand": {
+   "body": -2.34746,
+   "room": -2.11639
+  },
+  "right upper arm": {
+   "body": -2.02767,
+   "room": -2.08841
+  },
+  "right forearm": {
+   "body": -2.06843,
+   "room": -2.15205
+  },
+  "right hand": {
+   "body": -2.38282,
+   "room": -2.52389
+  },
+  "left thigh": {
+   "body": -2.06391,
+   "room": -1.9039
+  },
+  "left shin": {
+   "body": -1.94304,
+   "room": -1.7377
+  },
+  "left foot": {
+   "body": -2.41385,
+   "room": -1.56727
+  },
+  "right thigh": {
+   "body": -1.7959,
+   "room": -1.77572
+  },
+  "right shin": {
+   "body": -1.88601,
+   "room": -1.60459
+  },
+  "right foot": {
+   "body": -1.84355,
+   "room": -1.42676
+  },
+  "forehead": {
+   "body": -2.482,
+   "room": -2.22899
+  },
+  "nose": {
+   "body": -3.1004,
+   "room": -2.73095
+  },
+  "mouth": {
+   "body": -3.47305,
+   "room": -2.76709
+  },
+  "chin": {
+   "body": -2.86721,
+   "room": -2.97763
+  },
+  "back of head": {
+   "body": -1.7607,
+   "room": -1.54904
+  },
+  "left ear": {
+   "body": -2.23783,
+   "room": -1.82859
+  },
+  "left cheek": {
+   "body": -2.70253,
+   "room": -2.70622
+  },
+  "left hip": {
+   "body": -1.39974,
+   "room": -1.27294
+  },
+  "left shoulder": {
+   "body": -1.75154,
+   "room": -1.44982
+  },
+  "left elbow": {
+   "body": -1.56525,
+   "room": -1.43199
+  },
+  "left wrist": {
+   "body": -2.1229,
+   "room": -1.91779
+  },
+  "left palm": {
+   "body": -2.59396,
+   "room": -2.61164
+  },
+  "back of left hand": {
+   "body": -2.59462,
+   "room": -2.40001
+  },
+  "left thumb": {
+   "body": -2.42042,
+   "room": -2.48617
+  },
+  "left index finger": {
+   "body": -2.33156,
+   "room": -2.40309
+  },
+  "left knee": {
+   "body": -1.73863,
+   "room": -1.39488
+  },
+  "left calf": {
+   "body": -1.77996,
+   "room": -1.70659
+  },
+  "left ankle": {
+   "body": -1.61221,
+   "room": -1.61387
+  },
+  "left toes": {
+   "body": -1.91975,
+   "room": -1.20231
+  },
+  "left heel": {
+   "body": -1.58256,
+   "room": -1.42344
+  },
+  "right ear": {
+   "body": -2.29869,
+   "room": -1.88096
+  },
+  "right cheek": {
+   "body": -2.8795,
+   "room": -2.71533
+  },
+  "right hip": {
+   "body": -1.7537,
+   "room": -1.50473
+  },
+  "right shoulder": {
+   "body": -1.69737,
+   "room": -1.5873
+  },
+  "right elbow": {
+   "body": -1.54188,
+   "room": -1.61422
+  },
+  "right wrist": {
+   "body": -2.28223,
+   "room": -1.96102
+  },
+  "right palm": {
+   "body": -2.74148,
+   "room": -2.50217
+  },
+  "back of right hand": {
+   "body": -2.45873,
+   "room": -2.18434
+  },
+  "right thumb": {
+   "body": -2.30365,
+   "room": -2.02755
+  },
+  "right index finger": {
+   "body": -2.3955,
+   "room": -2.45865
+  },
+  "right knee": {
+   "body": -1.60581,
+   "room": -1.40627
+  },
+  "right calf": {
+   "body": -2.00078,
+   "room": -1.68781
+  },
+  "right ankle": {
+   "body": -1.73612,
+   "room": -1.7776
+  },
+  "right toes": {
+   "body": -1.54976,
+   "room": -1.1021
+  },
+  "right heel": {
+   "body": -1.56188,
+   "room": -1.63001
+  },
+  "navel": {
+   "body": -2.18319,
+   "room": -1.82094
+  }
+ }
+}
